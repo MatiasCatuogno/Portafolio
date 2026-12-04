@@ -1,0 +1,9 @@
+.vscode
+phpmailer
+config.php
+enviar.php
+package.json
+package-lock.json
+robots.txt
+sitemap.xml
+site.webmanifest

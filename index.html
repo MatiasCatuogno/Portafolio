@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="es">
+<head>
+<!-- Metadatos básicos -->
+ <meta charset="UTF-8" />
+ <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+ <meta name="format-detection" content="telephone=no" />
+ <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- Título y descripción (SEO) -->
+ <title>Matías Catuogno | Software Developer</title>
+ <meta name="description" content="Portfolio de Matías Catuogno, Software Developer" />
+ <meta name="keywords" content="Matías Catuogno, Software Developer, desarrollador de software, desarrollador web, portfolio" />
+ <meta name="author" content="Matías Catuogno" />
+ <meta name="robots" content="index, follow" />
+<!-- Indexación y canonical -->
+ <link rel="canonical" href="https://www.matiascatuogno.com.ar" />
+ <link rel="alternate" hreflang="es-AR" href="https://www.matiascatuogno.com.ar" />
+ <link rel="alternate" hreflang="x-default" href="https://www.matiascatuogno.com.ar" />
+ <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+<!-- FavIcon y Apple Touch Icon -->
+ <link rel="icon" href="assets/favicon/favicon.ico" type="image/x-icon" />
+ <link rel="shortcut icon" href="assets/favicon/favicon.ico" type="image/x-icon" />
+ <link rel="apple-touch-icon" href="assets/icon/logo_1_64x64.webp" />
+<!-- Conexiónes Tempranas -->
+ <link rel="preconnect" href="https://fonts.googleapis.com" />
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+<!-- Preloads de fuentes para mejorar el rendimiento -->
+ <link rel="preload" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'" crossorigin="anonymous" />
+ <noscript><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
+<!-- Iconos (lazy-load no bloqueante) -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css" media="print" onload="this.onload=null;this.media='all'" />
+ <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css"></noscript>
+<!-- CSS Crítico Inline -->
+ <style>*{margin:0px;padding:0px;box-sizing:border-box;}html{scroll-behavior:smooth;}body{font-family:'Outfit',sans-serif;background:var(--dark);color:var(--text);overflow-x:hidden;line-height:1.6;}.btn,.form-group input,.form-group textarea,.btn-submit{font-family:'Outfit',sans-serif;}.review-quote{font-family:Georgia, serif;}</style>
+<!-- Custom Css -->
+ <link rel="stylesheet" href="styles.css" type="text/css" as="style" />
+<!-- Mobile Metas -->
+ <meta name="mobile-web-app-capable" content="yes">
+ <meta name="theme-color" content="#ffa500" />
+ <meta name="msapplication-TileColor" content="#ffa500" />
+ <meta name="msapplication-config" content="browserconfig.xml" />
+ <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<!-- Open Graph -->
+ <meta property="og:type" content="website" />
+ <meta property="og:locale" content="es_AR" />
+ <meta property="og:title" content="Matías Catuogno | Software Developer" />
+ <meta property="og:image:width" content="1200" />
+ <meta property="og:image:height" content="630" />
+ <meta property="og:site_name" content="Matías Catuogno" />
+ <meta property="og:url" content="https://www.matiascatuogno.com.ar" />
+ <meta property="og:image" content="https://www.matiascatuogno.com.ar/assets/icon/logo3.webp" />
+ <meta property="og:image:alt" content="Portfolio de Matías Catuogno, Software Developer" />
+ <meta property="og:description" content="Portfolio de Matías Catuogno, Software Developer" />
+<!-- Twitter Cards -->
+ <meta name="twitter:site" content="@USUARIO-DE-X" />
+ <meta name="twitter:card" content="summary_large_image" />
+ <meta name="twitter:title" content="Matías Catuogno | Software Developer" />
+ <meta name="twitter:description" content="Portfolio de Matías Catuogno, Software Developer" />
+ <meta name="twitter:image" content="https://www.matiascatuogno.com.ar/assets/icon/logo3.webp" />
+</head>
+<body>
+ <a class="skip-link" href="#main">Saltar al contenido</a>
+ <header>
+<!-- NAV -->
+  <nav class="menu-desktop">
+   <a href="#" class="nlogo">
+    <span class="nlogo-name">Matías Catuogno</span>
+   </a>
+   <ul class="nlinks">
+    <li><a href="#about">¿Quién Soy?</a></li>
+    <li><a href="#projects">Proyectos</a></li>
+    <li><a href="#skills">Habilidades</a></li>
+    <li><a href="#contact">Contacto</a></li>
+   </ul>
+   <div class="ncta">
+    <a href="assets/cv/Matias-Catuogno-CV.pdf" class="btn btn-cv" download>Descargar CV</a>
+   </div>
+  </nav>
+<!-- MENU-BTN -->
+  <div class="menu-btn" id="menu-btn" role="button" aria-controls="primary-nav" aria-expanded="false" tabindex="0" aria-label="Abrir menú">
+   <span class="top-bun"></span>
+   <span class="stuffing"></span>
+   <span class="bottom-bun"></span>
+   <nav class="nav-bar" id="primary-nav" role="navigation" aria-label="Menú principal">
+    <ul class="nav-bar-ul">
+     <li class="nav-bar-li">
+      <a href="#" class="nav-bar-a">
+       <i class="fas fa-home" aria-hidden="true"></i>Inicio
+      </a>
+     </li>
+     <li class="nav-bar-li">
+      <a href="#about" class="nav-bar-a">
+       <i class="fas fa-user" aria-hidden="true"></i>¿Quién Soy?
+      </a>
+     </li>
+     <li class="nav-bar-li">
+      <a href="#projects" class="nav-bar-a">
+       <i class="fa-solid fa-code" aria-hidden="true"></i>Proyectos
+      </a>
+     </li>
+     <li class="nav-bar-li">
+      <a href="#skills" class="nav-bar-a">
+       <i class="fas fa-laptop-code" aria-hidden="true"></i>Habilidades
+      </a>
+     </li>
+     <li class="nav-bar-li">
+      <a href="#contact" class="nav-bar-a">
+       <i class="fa-solid fa-envelope" aria-hidden="true"></i>Contacto
+      </a>
+     </li>
+    </ul>
+   </nav>
+  </div>
+ </header>
+<!-- MAIN CONTENT -->
+ <main id="main">
+<!-- HERO -->
+  <section class="hero">
+   <div class="hero-lines"></div>
+   <div class="hero-glow"></div>
+   <article class="hero-content">
+    <div class="hero-badge">
+    <span class="hero-badge-dot"></span>Boulogne Sur Mer · Zona Norte · Buenos Aires
+    </div>
+    <h1 class="grad">Matías Catuogno
+    <br />
+    <span class="grad">Software Developer</span>
+    </h1>
+    <p class="hero-sub">Software developer enfocado en soluciones digitales. Especialista en Stack MERN y<br> Todo entorno Javascript/Typescript.</p>
+    <div class="hero-btns">
+    <a href="#projects" class="btn btn-fill btn-lg">Ver proyectos</a>
+    <a href="#about" class="btn btn-ghost btn-lg">Conocer mi perfil</a>
+    </div>
+   </article>
+  </section>
+<!-- STATS -->
+  <section class="stats">
+   <article class="stat">
+    <p class="stat-num">10</p>
+    <p class="stat-label">Proyectos publicados</p>
+   </article>
+   <article class="stat">
+    <p class="stat-num">Junior</p>
+    <p class="stat-label">Nivel profesional</p>
+   </article>
+   <article class="stat">
+    <p class="stat-num">Coderhouse</p>
+    <p class="stat-label">Formación en programación</p>
+   </article>
+   <article class="stat">
+    <p class="stat-num">Buenos Aires</p>
+    <p class="stat-label">Ubicación</p>
+   </article>
+  </section>
+  <div class="divider"></div>
+<!-- ABOUT -->
+  <section class="about" id="about">
+   <article class="section-inner">
+    <p class="section-label">Sobre mí</p>
+    <h2 class="section-title">¿Quién soy?</h2>
+    <section class="about-grid">
+     <div class="about-text">
+      <p>Soy Matías Catuogno, Software Developer con formación en Coderhouse y experiencia en el desarrollo de proyectos propios y para clientes, abarcando todo el ciclo de vida de una aplicación: desde el análisis y diseño hasta el despliegue.</p>
+      <p>Me especializo en construir aplicaciones web funcionales, escalables y mantenibles, aplicando buenas prácticas, arquitectura modular y enfoque en la experiencia del usuario.</p>
+      <article class="values">
+       <div class="value-item">
+        <div class="value-icon">
+         <i class="fa-solid fa-eye" aria-hidden="true"></i>
+        </div>
+        <div>
+         <div class="value-name">Aprendizaje continuo</div>
+         <div class="value-desc">Complemento mi formación con cursos y práctica, aplicando lo aprendido en proyectos.</div>
+        </div>
+       </div>
+       <div class="value-item">
+        <div class="value-icon">
+         <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+        </div>
+        <div>
+         <div class="value-name">Resolución de problemas</div>
+         <div class="value-desc">Analizo cada necesidad y busco convertirla en una solución clara y fácil de mantener.</div>
+        </div>
+       </div>
+       <div class="value-item">
+        <div class="value-icon">
+         <i class="fa-solid fa-handshake" aria-hidden="true"></i>
+        </div>
+        <div>
+         <div class="value-name">Trabajo en equipo</div>
+         <div class="value-desc">Valoro la comunicación clara, escuchar ideas y coordinar avances para lograr un buen resultado.</div>
+        </div>
+       </div>
+      </article>
+     </div>
+     <aside class="about-visual">
+      <article class="about-card">
+       <h3 class="about-card-title">ENFOQUE DE TRABAJO</h3>
+       <p class="about-card-text">Me involucro en cada etapa del desarrollo, desde entender la necesidad hasta implementar y publicar la solución.</p>
+      </article>
+      <article class="about-card">
+       <h3 class="about-card-title">FORMACIÓN</h3>
+       <p class="about-card-text">Me formé en desarrollo web en Coderhouse y con cursos complementarios, reforzando lo aprendido con proyectos personales y para clientes.</p>
+      </article>
+      <article class="about-card">
+       <h3 class="about-card-title">OBJETIVO PROFESIONAL</h3>
+       <p class="about-card-text">Quiero seguir creciendo como desarrollador Junior y sumarme a proyectos donde pueda aportar, aprender y asumir nuevos desafíos.</p>
+      </article>
+     </aside>
+    </section>
+   </article>
+  </section>
+  <div class="divider"></div>
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+   <article class="section-inner">
+    <p class="section-label">Tecnologías y herramientas</p>
+    <h2 class="section-title">Habilidades</h2>
+    <p class="section-sub">Tecnologías de desarrollo web, herramientas de despliegue y software de diseño que utilizo en mis proyectos.</p>
+    <section class="skills-grid">
+     <article class="skill-card">
+      <h3 class="about-card-title">FRONT-END</h3>
+      <div class="tech-tags">
+       <span class="tag">JavaScript</span>
+       <span class="tag">TypeScript</span>
+       <span class="tag">React.js</span>
+       <span class="tag">Tailwind CSS</span>
+       <span class="tag">Bootstrap</span>
+       <span class="tag">Sass</span>
+       <span class="tag">CSS3</span>
+       <span class="tag">HTML5</span>
+      </div>
+     </article>
+     <article class="skill-card">
+      <h3 class="about-card-title">BACK-END</h3>
+      <div class="tech-tags">
+       <span class="tag">Nest.js</span>
+       <span class="tag">Node.js</span>
+       <span class="tag">Express.js</span>
+       <span class="tag">MongoDB</span>
+       <span class="tag">Nodemon</span>
+       <span class="tag">JWT</span>
+       <span class="tag">Socket.IO</span>
+       <span class="tag">Swagger</span>
+       <span class="tag">Artillery</span>
+       <span class="tag">Twilio</span>
+       <span class="tag">PHP</span>
+       <span class="tag">MySQL</span>
+       <span class="tag">Docker</span>
+       <span class="tag">Kubernetes</span>
+       <span class="tag">Firebase</span>
+       <span class="tag">Sequelize</span>
+      </div>
+     </article>
+     <article class="skill-card">
+      <h3 class="about-card-title">HERRAMIENTAS Y DISEÑO</h3>
+      <div class="tech-tags">
+       <span class="tag">npm</span>
+       <span class="tag">Postman</span>
+       <span class="tag">Cloudflare</span>
+       <span class="tag">Netlify</span>
+       <span class="tag">Glitch</span>
+       <span class="tag">Vercel</span>
+       <span class="tag">ESLint</span>
+       <span class="tag">Git</span>
+       <span class="tag">GitHub</span>
+       <span class="tag">GitHub Pages</span>
+       <span class="tag">Figma</span>
+       <span class="tag">Adobe Photoshop</span>
+       <span class="tag">Adobe Illustrator</span>
+       <span class="tag">Adobe Premiere Pro</span>
+      </div>
+     </article>
+    </section>
+   </article>
+  </section>
+  <div class="divider"></div>
+<!-- PROJECTS -->
+  <section class="projects" id="projects">
+   <article class="section-inner">
+    <p class="section-label">Trabajo seleccionado</p>
+    <h2 class="section-title">Proyectos</h2>
+    <p class="section-sub">Una selección de proyectos desplegados y desarrollos personales.</p>
+    <section class="projects-grid">
+     <a class="project-card" href="https://www.itp-company.com.ar" target="_blank" rel="noopener noreferrer">
+      <img class="project-preview" src="./assets/img/projects/itp-company.jpeg" alt="[COMPLETAR: vista previa del proyecto 1]" loading="lazy" />
+      <div class="project-content">
+       <h3 class="project-title">Itp-Company | Mudanzas Personalizadas de Laboratorio</h3>
+       <p class="project-desc">Especialistas en mudanzas de laboratorios. Trasladamos equipos con máxima seguridad y profesionalismo. Más de 200 clientes confían en ITP Company.</p>
+      </div>
+     </a>
+     <a class="project-card" href="https://www.cerbelu.com.ar" target="_blank" rel="noopener noreferrer">
+      <img class="project-preview" src="./assets/img/projects/cerbelu.jpeg" alt="[COMPLETAR: vista previa del proyecto 2]" loading="lazy" />
+      <div class="project-content">
+       <h3 class="project-title">Cerbelu | Losas Premoldeadas de Hormigón</h3>
+       <p class="project-desc">Fabricante de losas de hormigón premoldeadas para techos y entrepisos, 30 años de trayectoria. Losas con cielorraso terminado con núcleo de poliestireno</p>
+      </div>
+     </a>
+     <a class="project-card" href="https://mcsolutions-chi.vercel.app/" target="_blank" rel="noopener noreferrer">
+      <img class="project-preview" src="./assets/img/projects/mc-solutions.jpeg" alt="[COMPLETAR: vista previa del proyecto 3]" loading="lazy" />
+      <div class="project-content">
+       <h3 class="project-title">MC Solutions | Soluciones Informáticas</h3>
+       <p class="project-desc">Ofrecemos servicio técnico especializado en reparación de computadoras, desarrollo web y soporte IT. Soluciones informáticas, mantenimiento de equipos y asesoramiento tecnológico. </p>
+      </div>
+     </a>
+    </section>
+   </article>
+  </section>
+  <div class="divider"></div>
+<!-- CONTACT -->
+  <section class="contact" id="contact">
+   <article class="section-inner">
+    <p class="section-label">Contacto</p>
+    <h2 class="section-title">¿En qué puedo ayudarte?</h2>
+    <section class="contact-grid">
+     <form class="contact-form" id="form" novalidate aria-describedby="form-valid-msg">
+      <p class="form-title">Enviar mensaje</p>
+      <div class="form-row">
+       <div class="form-group">
+        <label for="nombre">Nombre *</label>
+        <input type="text" name="nombre" id="nombre" placeholder="Tu nombre" aria-required="true" aria-describedby="error-nombre" required />
+        <p class="form-error" id="error-nombre">El nombre debe tener entre 1 y 30 caracteres</p>
+       </div>
+       <div class="form-group">
+        <label for="email">Correo electrónico *</label>
+        <input type="email" name="email" id="email" placeholder="tu@email.com" aria-required="true" aria-describedby="error-email" required />
+        <p class="form-error" id="error-email">El correo es obligatorio para el formulario</p>
+       </div>
+      </div>
+      <div class="form-group">
+       <label for="asunto">Asunto *</label>
+       <input type="text" name="asunto" id="asunto" placeholder="¿En qué puedo ayudarte?" aria-required="true" aria-describedby="error-asunto" required />
+       <p class="form-error" id="error-asunto">El asunto debe tener entre 1 y 20 caracteres</p>
+      </div>
+      <div class="form-group">
+       <label for="mensaje">Mensaje *</label>
+       <textarea rows="5" name="mensaje" id="mensaje" placeholder="Contame tu consulta o problema..." aria-required="true" aria-describedby="error-mensaje" required></textarea>
+       <p class="form-error" id="error-mensaje">El mensaje debe tener por lo menos 4 caracteres y un maximo de 500 caracteres</p>
+      </div>
+      <p class="form-note">(*) Todos los campos son obligatorios.</p>
+      <button type="submit" class="btn-submit">Enviar mensaje</button>
+      <p class="form-correcto" id="form-msj-correcto" role="status" aria-live="polite">El formulario ha sido enviado correctamente.</p>
+     </form>
+    </section>
+   </article>
+  </section>
+ </main>
+<!-- FOOTER -->
+ <footer>
+  <section class="footer-inner">
+   <article class="footer-top">
+    <div class="footer-brand">
+     <a href="#" class="nlogo">
+      <span class="nlogo-name"><span>Matías Catuogno</span></span>
+     </a>
+     <p class="hero-sub">Software developer enfocado en soluciones digitales. Especialista en Stack MERN y<br> Todo entorno Javascript/Typescript.</p>
+    </div>
+    <aside class="footer-links">
+     <h3>Navegación</h3>
+     <ul>
+      <li><a href="#about">¿Quién soy?</a></li>
+      <li><a href="#projects">Proyectos</a></li>
+      <li><a href="#skills">Habilidades</a></li>
+      <li><a href="#contact">Contacto</a></li>
+     </ul>
+    </aside>
+    <aside class="footer-links">
+     <h3>Portfolio</h3>
+     <ul>
+      <li><a href="#projects">Proyectos</a></li>
+      <li><a href="#skills">Tecnologías</a></li>
+      <li><a href="#about">Formación</a></li>
+      <li><a href="#contact">Contacto</a></li>
+     </ul>
+    </aside>
+   </article>
+   <article class="footer-bottom-613px">
+    <div class="social-links">
+     <a rel="noopener noreferrer" href="https://github.com/matiascatuogno" title="GitHub" target="_blank" class="social-link" aria-label="GitHub">
+      <i class="fa-brands fa-github" aria-hidden="true"></i>
+     </a>
+     <a rel="noopener" href="https://www.linkedin.com/in/matiascatuogno/" title="LinkedIn" target="_blank" class="social-link" aria-label="LinkedIn">
+      <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+     </a>
+     <a href="mailto:matiascatuogno@gmail.com" title="Correo" class="social-link" aria-label="Correo Electrónico">
+      <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+     </a>
+    </div>
+    <div class="footer-copy" id="copyright613"></div>
+   </article>
+   <article class="footer-bottom">
+    <div class="footer-copy" id="copyright"></div>
+    <div class="social-links">
+     <a rel="noopener noreferrer" href="https://github.com/matiascatuogno" title="GitHub" target="_blank" class="social-link" aria-label="GitHub">
+      <i class="fa-brands fa-github" aria-hidden="true"></i>
+     </a>
+     <a rel="noopener" href="https://www.linkedin.com/in/matiascatuogno/" title="LinkedIn" target="_blank" class="social-link" aria-label="LinkedIn">
+      <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+     </a>
+     <a href="mailto:matiascatuogno@gmail.com" title="Correo" class="social-link" aria-label="Correo Electrónico">
+      <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+     </a>
+    </div>
+   </article>
+  </section>
+ </footer>
+<!-- SCRIPTS -->
+ <script src="./newdate.js?v=3" type="text/javascript" defer></script>
+ <script src="./menubtn.js?v=2" type="text/javascript" defer></script>
+ <script src="./form.js" type="text/javascript" defer></script>
+ <script type="application/ld+json">
+  {
+   "@context": "https://schema.org",
+   "@type": "Person",
+   "@id": "https://www.matiascatuogno.com.ar",
+   "name": "Matías Catuogno",
+   "url": "https://www.matiascatuogno.com.ar",
+   "logo": "https://www.matiascatuogno.com.ar/assets/icon/logo1.webp",
+   "jobTitle": "Software Developer",
+   "description": "Software Developer, Zona Norte de Buenos Aires. Software developer enfocado en soluciones digitales. Especialista en Stack MERN y Todo entorno Javascript/Typescript.",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Boulogne Sur Mer",
+    "addressRegion": "Buenos Aires",
+    "addressCountry": "AR"
+   },
+   "sameAs": [
+    "https://github.com/matiascatuogno",
+    "https://www.linkedin.com/in/matiascatuogno/"
+   ]
+  }
+ </script>
+</body>
+</html>
