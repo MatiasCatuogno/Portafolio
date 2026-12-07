@@ -67,9 +67,9 @@
     <span class="nlogo-name">Matías Catuogno</span>
    </a>
    <ul class="nlinks">
-    <li><a href="#about">¿Quién Soy?</a></li>
     <li><a href="#projects">Proyectos</a></li>
     <li><a href="#skills">Habilidades</a></li>
+    <li><a href="#about">¿Quién Soy?</a></li>
     <li><a href="#contact">Contacto</a></li>
    </ul>
    <div class="ncta">
@@ -89,11 +89,6 @@
       </a>
      </li>
      <li class="nav-bar-li">
-      <a href="#about" class="nav-bar-a">
-       <i class="fas fa-user" aria-hidden="true"></i>¿Quién Soy?
-      </a>
-     </li>
-     <li class="nav-bar-li">
       <a href="#projects" class="nav-bar-a">
        <i class="fa-solid fa-code" aria-hidden="true"></i>Proyectos
       </a>
@@ -101,6 +96,11 @@
      <li class="nav-bar-li">
       <a href="#skills" class="nav-bar-a">
        <i class="fas fa-laptop-code" aria-hidden="true"></i>Habilidades
+      </a>
+     </li>
+     <li class="nav-bar-li">
+      <a href="#about" class="nav-bar-a">
+       <i class="fas fa-user" aria-hidden="true"></i>¿Quién Soy?
       </a>
      </li>
      <li class="nav-bar-li">
@@ -116,22 +116,21 @@
  <main id="main">
 <!-- HERO -->
   <section class="hero">
-   <div class="hero-lines"></div>
-   <div class="hero-glow"></div>
    <article class="hero-content">
     <div class="hero-badge">
-    <span class="hero-badge-dot"></span>Boulogne Sur Mer · Zona Norte · Buenos Aires
+     <span class="hero-badge-dot"></span>Boulogne Sur Mer · Zona Norte · Buenos Aires
     </div>
     <h1 class="grad">Matías Catuogno
-    <br />
-    <span class="grad">Software Developer</span>
+     <br />
+     <span class="grad">Software Developer</span>
     </h1>
     <p class="hero-sub">Software developer enfocado en soluciones digitales. Especialista en Stack MERN y<br> Todo entorno Javascript/Typescript.</p>
     <div class="hero-btns">
-    <a href="#projects" class="btn btn-fill btn-lg">Ver proyectos</a>
-    <a href="#about" class="btn btn-ghost btn-lg">Conocer mi perfil</a>
+     <a href="#projects" class="btn btn-fill btn-lg">Ver proyectos</a>
+     <a href="#about" class="btn btn-ghost btn-lg">Conocer mi perfil</a>
     </div>
    </article>
+   <img class="hero-portrait" src="./assets/icon/foto.png" alt="Retrato de Matías Catuogno" />
   </section>
 <!-- STATS -->
   <section class="stats">
@@ -153,64 +152,85 @@
    </article>
   </section>
   <div class="divider"></div>
-<!-- ABOUT -->
-  <section class="about" id="about">
+<!-- PROJECTS -->
+  <section class="projects" id="projects">
    <article class="section-inner">
-    <p class="section-label">Sobre mí</p>
-    <h2 class="section-title">¿Quién soy?</h2>
-    <section class="about-grid">
-     <div class="about-text">
-      <p>Soy Matías Catuogno, Software Developer con formación en Coderhouse y experiencia en el desarrollo de proyectos propios y para clientes, abarcando todo el ciclo de vida de una aplicación: desde el análisis y diseño hasta el despliegue.</p>
-      <p>Me especializo en construir aplicaciones web funcionales, escalables y mantenibles, aplicando buenas prácticas, arquitectura modular y enfoque en la experiencia del usuario.</p>
-      <article class="values">
-       <div class="value-item">
-        <div class="value-icon">
-         <i class="fa-solid fa-eye" aria-hidden="true"></i>
-        </div>
-        <div>
-         <div class="value-name">Aprendizaje continuo</div>
-         <div class="value-desc">Complemento mi formación con cursos y práctica, aplicando lo aprendido en proyectos.</div>
-        </div>
-       </div>
-       <div class="value-item">
-        <div class="value-icon">
-         <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
-        </div>
-        <div>
-         <div class="value-name">Resolución de problemas</div>
-         <div class="value-desc">Analizo cada necesidad y busco convertirla en una solución clara y fácil de mantener.</div>
-        </div>
-       </div>
-       <div class="value-item">
-        <div class="value-icon">
-         <i class="fa-solid fa-handshake" aria-hidden="true"></i>
-        </div>
-        <div>
-         <div class="value-name">Trabajo en equipo</div>
-         <div class="value-desc">Valoro la comunicación clara, escuchar ideas y coordinar avances para lograr un buen resultado.</div>
-        </div>
-       </div>
-      </article>
-     </div>
-     <aside class="about-visual">
-      <article class="about-card">
-       <h3 class="about-card-title">ENFOQUE DE TRABAJO</h3>
-       <p class="about-card-text">Me involucro en cada etapa del desarrollo, desde entender la necesidad hasta implementar y publicar la solución.</p>
-      </article>
-      <article class="about-card">
-       <h3 class="about-card-title">FORMACIÓN</h3>
-       <p class="about-card-text">Me formé en desarrollo web en Coderhouse y con cursos complementarios, reforzando lo aprendido con proyectos personales y para clientes.</p>
-      </article>
-      <article class="about-card">
-       <h3 class="about-card-title">OBJETIVO PROFESIONAL</h3>
-       <p class="about-card-text">Quiero seguir creciendo como desarrollador Junior y sumarme a proyectos donde pueda aportar, aprender y asumir nuevos desafíos.</p>
-      </article>
-     </aside>
+    <p class="section-label">Trabajo seleccionado</p>
+    <h2 class="section-title">Clientes</h2>
+    <p class="section-sub">Una selección de trabajos hechos para clientes.</p>
+    <section class="projects-grid">
+     <a class="project-card" href="https://mcsolutions-chi.vercel.app/" target="_blank" rel="noopener noreferrer">
+      <img class="project-preview" src="./assets/img/projects/mc-solutions.jpeg" alt="indexPhoto" loading="lazy" />
+      <div class="project-content">
+       <h3 class="project-title">MC Solutions | Soluciones Informáticas</h3>
+       <p class="project-desc">Ofrecemos servicio técnico especializado en reparación de computadoras, desarrollo web y soporte IT. Soluciones informáticas, mantenimiento de equipos y asesoramiento tecnológico. </p>
+      </div>
+     </a>
+     <a class="project-card" href="https://www.itp-company.com.ar" target="_blank" rel="noopener noreferrer">
+      <img class="project-preview" src="./assets/img/projects/itp-company.jpeg" alt="indexPhoto" loading="lazy" />
+      <div class="project-content">
+       <h3 class="project-title">Itp-Company | Mudanzas Personalizadas de Laboratorio</h3>
+       <p class="project-desc">Especialistas en mudanzas de laboratorios. Trasladamos equipos con máxima seguridad y profesionalismo. Más de 200 clientes confían en ITP Company.</p>
+      </div>
+     </a>
+     <a class="project-card" href="https://www.cerbelu.com.ar" target="_blank" rel="noopener noreferrer">
+      <img class="project-preview" src="./assets/img/projects/cerbelu.jpeg" alt="indexPhoto" loading="lazy" />
+      <div class="project-content">
+       <h3 class="project-title">Cerbelu | Losas Premoldeadas de Hormigón</h3>
+       <p class="project-desc">Fabricante de losas de hormigón premoldeadas para techos y entrepisos, 30 años de trayectoria. Losas con cielorraso terminado con núcleo de poliestireno</p>
+      </div>
+     </a>
+    </section>
+    <br>
+    <h2 class="section-title">Proyectos</h2>
+    <h3 class="section-subtitle">Frontend</h3>
+    <p class="section-sub">Interfaces web desarrolladas con JavaScript y React para practicar experiencias dinámicas, accesibles y adaptables.</p>
+    <section class="projects-grid">
+     <a class="project-card" href="https://matiascatuogno.github.io/Tic-Tac-Toe/" target="_blank" rel="noopener noreferrer">
+      <img class="project-preview" src="./assets/img/projects/tic-tac-toe.jpeg" alt="indexPhoto" loading="lazy" />
+      <div class="project-content">
+       <h3 class="project-title">Tic Tac Toe</h3>
+       <p class="project-desc">Juego clásico de Tic Tac Toe implementado en React</p>
+      </div>
+     </a>
+     <a class="project-card" href="https://matiascatuogno.github.io/Buscador-De-Peliculas/" target="_blank" rel="noopener noreferrer">
+      <img class="project-preview" src="./assets/img/projects/buscador-peliculas.jpeg" alt="indexPhoto" loading="lazy" />
+      <div class="project-content">
+       <h3 class="project-title">Buscador de Películas</h3>
+       <p class="project-desc">Aplicación para buscar películas y sus descripciones basados en sus nombres.</p>
+      </div>
+     </a>
+     <a class="project-card" href="https://divisaconverter.vercel.app/" target="_blank" rel="noopener noreferrer">
+      <img class="project-preview" src="./assets/img/projects/divisa-converter.jpeg" alt="indexPhoto" loading="lazy" />
+      <div class="project-content">
+       <h3 class="project-title">Divisa Converter | Conversor de Monedas</h3>
+       <p class="project-desc">Aplicación web para convertir entre diferentes monedas en tiempo real. Con una interfaz intuitiva y datos actualizados constantemente.</p>
+      </div>
+     </a>
+    </section>
+    <br>
+    <h3 class="section-subtitle">Backend</h3>
+    <p class="section-sub">APIs y servicios desarrollados con Node.js para gestionar datos, autenticación y operaciones entre servidor e interfaz.</p>
+    <section class="projects-grid">
+     <a class="project-card" href="https://backend-jwt-auth.onrender.com/" target="_blank" rel="noopener noreferrer">
+      <img class="project-preview" src="./assets/img/projects/backend-jwt-auth.jpeg" alt="indexPhoto" loading="lazy" />
+      <div class="project-content">
+       <h3 class="project-title">API Ecommerce | Backend con JWT</h3>
+       <p class="project-desc">API REST para un ecommerce de tecnología y electrodomésticos. Incluye autenticación JWT, consulta de stock en tiempo real y registro de compras mediante cuentas de usuario.</p>
+      </div>
+     </a>
+     <a class="project-card" href="https://api-ecommerce-y34t.onrender.com/" target="_blank" rel="noopener noreferrer">
+      <img class="project-preview" src="./assets/img/projects/api-ecommerce.jpeg" alt="indexPhoto" loading="lazy" />
+      <div class="project-content">
+       <h3 class="project-title">Api-Ecommerce</h3>
+       <p class="project-desc">API REST para la gestión de productos de comercio electrónico, con operaciones disponibles y visualización de datos en tiempo real.</p>
+      </div>
+     </a>
     </section>
    </article>
   </section>
   <div class="divider"></div>
-  <!-- SKILLS -->
+<!-- SKILLS -->
   <section class="skills" id="skills">
    <article class="section-inner">
     <p class="section-label">Tecnologías y herramientas</p>
@@ -274,53 +294,63 @@
    </article>
   </section>
   <div class="divider"></div>
-<!-- PROJECTS -->
-  <section class="projects" id="projects">
+  <!-- ABOUT -->
+  <section class="about" id="about">
    <article class="section-inner">
-    <p class="section-label">Trabajo seleccionado</p>
-    <h2 class="section-title">Clientes</h2>
-    <p class="section-sub">Una selección de trabajos hechos para clientes.</p>
-    <section class="projects-grid">
-     <a class="project-card" href="https://www.itp-company.com.ar" target="_blank" rel="noopener noreferrer">
-      <img class="project-preview" src="./assets/img/projects/itp-company.jpeg" alt="indexPhoto" loading="lazy" />
-      <div class="project-content">
-       <h3 class="project-title">Itp-Company | Mudanzas Personalizadas de Laboratorio</h3>
-       <p class="project-desc">Especialistas en mudanzas de laboratorios. Trasladamos equipos con máxima seguridad y profesionalismo. Más de 200 clientes confían en ITP Company.</p>
-      </div>
-     </a>
-     <a class="project-card" href="https://www.cerbelu.com.ar" target="_blank" rel="noopener noreferrer">
-      <img class="project-preview" src="./assets/img/projects/cerbelu.jpeg" alt="indexPhoto" loading="lazy" />
-      <div class="project-content">
-       <h3 class="project-title">Cerbelu | Losas Premoldeadas de Hormigón</h3>
-       <p class="project-desc">Fabricante de losas de hormigón premoldeadas para techos y entrepisos, 30 años de trayectoria. Losas con cielorraso terminado con núcleo de poliestireno</p>
-      </div>
-     </a>
-     <a class="project-card" href="https://mcsolutions-chi.vercel.app/" target="_blank" rel="noopener noreferrer">
-      <img class="project-preview" src="./assets/img/projects/mc-solutions.jpeg" alt="indexPhoto" loading="lazy" />
-      <div class="project-content">
-       <h3 class="project-title">MC Solutions | Soluciones Informáticas</h3>
-       <p class="project-desc">Ofrecemos servicio técnico especializado en reparación de computadoras, desarrollo web y soporte IT. Soluciones informáticas, mantenimiento de equipos y asesoramiento tecnológico. </p>
-      </div>
-     </a>
-    </section>
-    <br>
-    <h2 class="section-title">Proyectos</h2>
-    <p class="section-sub">Una selección de proyectos desplegados y desarrollos personales.</p>
-    <section class="projects-grid">
-     <a class="project-card" href="https://divisaconverter.vercel.app/" target="_blank" rel="noopener noreferrer">
-      <img class="project-preview" src="./assets/img/projects/divisa-converter.jpeg" alt="indexPhoto" loading="lazy" />
-      <div class="project-content">
-       <h3 class="project-title">Divisa Converter | Conversor de Monedas</h3>
-       <p class="project-desc">Aplicación web para convertir entre diferentes monedas en tiempo real. Con una interfaz intuitiva y datos actualizados constantemente.</p>
-      </div>
-     </a>
-     <a class="project-card" href="https://backend-jwt-auth.onrender.com/" target="_blank" rel="noopener noreferrer">
-      <img class="project-preview" src="./assets/img/projects/backend-jwt-auth.jpeg" alt="indexPhoto" loading="lazy" />
-      <div class="project-content">
-       <h3 class="project-title">Api-Ecommerce | Backend JWT Auth</h3>
-       <p class="project-desc">Api-Ecommerce de productos de tecnología y electrodomésticos con autenticación JWT. Vista en tiempo real de los productos en stock. Posibilidad de comprar los producots con una cuenta creada.</p>
-      </div>
-     </a>
+    <div class="section-inner-div">
+     <p class="section-label">Sobre mí</p>
+     <h2 class="section-title">¿Quién soy?</h2>
+     <div class="about-text">
+      <p>Soy Matías Catuogno, Software Developer con formación en Coderhouse y experiencia en el desarrollo de aplicaciones web propias y para clientes. Mi trayectoria comenzó con HTML, CSS y JavaScript y fue incorporando React, TypeScript, Node.js, Express y bases de datos como MongoDB y MySQL. A lo largo de esta formación, he trabajado en proyectos que abarcan desde interfaces dinámicas y aplicaciones interactivas hasta APIs REST, autenticación JWT y servicios backend desplegados en producción.</p>
+      <p>Me especializo en transformar necesidades reales en soluciones digitales funcionales, escalables y fáciles de mantener. Participo en todo el ciclo de desarrollo, incluyendo el análisis de requerimientos, diseño de interfaces, programación, integración de servicios, control de versiones con Git y despliegue en plataformas como Vercel, Render y Netlify. Disfruto resolver problemas con una visión integral, cuidando tanto la experiencia del usuario como la estructura del código y busco seguir creciendo en entornos profesionales donde pueda aportar valor, colaborar con otros desarrolladores y asumir nuevos desafíos tecnológicos.</p>
+     </div>
+    </div>
+    <section class="about-grid">
+     <div class="about-text">
+      <article class="values">
+       <div class="value-item">
+        <div class="value-icon">
+         <i class="fa-solid fa-eye" aria-hidden="true"></i>
+        </div>
+        <div>
+         <div class="value-name">Aprendizaje constante</div>
+         <div class="value-desc">Actualizo mis conocimientos mediante cursos y práctica, aplicando cada aprendizaje en nuevos proyectos.</div>
+        </div>
+       </div>
+       <div class="value-item">
+        <div class="value-icon">
+         <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+        </div>
+        <div>
+         <div class="value-name">Soluciones prácticas</div>
+         <div class="value-desc">Analizo los requerimientos para convertir cada necesidad en una solución clara, útil y fácil de mantener.</div>
+        </div>
+       </div>
+       <div class="value-item">
+        <div class="value-icon">
+         <i class="fa-solid fa-handshake" aria-hidden="true"></i>
+        </div>
+        <div>
+         <div class="value-name">Colaboración profesional</div>
+         <div class="value-desc">Promuevo una comunicación clara y escucho distintas ideas para coordinar avances y alcanzar buenos resultados.</div>
+        </div>
+       </div>
+      </article>
+     </div>
+     <aside class="about-visual">
+      <article class="about-card">
+       <h3 class="about-card-title">ENFOQUE DE TRABAJO</h3>
+       <p class="about-card-text">Participo en todo el proceso: entiendo el problema, diseño la solución, desarrollo la aplicación y coordino su publicación.</p>
+      </article>
+      <article class="about-card">
+       <h3 class="about-card-title">FORMACIÓN</h3>
+       <p class="about-card-text">Me formé en desarrollo web en Coderhouse y complemento mi formación con cursos, práctica personal y trabajos para clientes.</p>
+      </article>
+      <article class="about-card">
+       <h3 class="about-card-title">OBJETIVO PROFESIONAL</h3>
+       <p class="about-card-text">Busco seguir creciendo como desarrollador Junior y aportar valor en proyectos que impliquen aprendizaje y nuevos desafíos.</p>
+      </article>
+     </aside>
     </section>
    </article>
   </section>
@@ -376,9 +406,9 @@
     <aside class="footer-links">
      <h3>Navegación</h3>
      <ul>
-      <li><a href="#about">¿Quién soy?</a></li>
       <li><a href="#projects">Proyectos</a></li>
       <li><a href="#skills">Habilidades</a></li>
+      <li><a href="#about">¿Quién soy?</a></li>
       <li><a href="#contact">Contacto</a></li>
      </ul>
     </aside>

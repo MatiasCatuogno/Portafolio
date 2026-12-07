@@ -234,44 +234,18 @@ a:focus-visible {
 }
 /* HERO */
 .hero {
+ width: 100%;
  display: flex;
  overflow: hidden;
  min-height: 100vh;
  text-align: center;
  position: relative;
  align-items: center;
+ padding: 120px 0px;
  justify-content: center;
- padding: 120px 24px 100px;
 }
-.hero-glow {
- inset: 0;
- position: absolute;
- pointer-events: none;
-}
-.hero-glow::before {
- top: -10%;
- left: 10%;
- width: 80%;
- height: 70%;
- content: '';
- position: absolute;
- background: radial-gradient(ellipse 70% 50% at 50% 30%, rgba(70, 114, 254, .16) 0%, transparent 70%);
-}
-.hero-glow::after {
- right: 0;
- width: 50%;
- height: 50%;
- content: '';
- bottom: -10%;
- position: absolute;
- background: radial-gradient(ellipse 60% 40% at 80% 80%, rgba(74, 74, 74, .10) 0%, transparent 70%);
-}
-.hero-lines {
- inset: 0;
- position: absolute;
- pointer-events: none;
- background-size: 60px 60px;
- background-image: linear-gradient(rgba(70, 114, 254, .04) 1px, transparent 1px), linear-gradient(90deg, rgba(70, 114, 254, .04) 1px, transparent 1px);
+.hero-portrait {
+ width: 825px;
 }
 .hero-content {
  z-index: 1;
@@ -382,6 +356,9 @@ section {
  margin: 0px auto;
  max-width: 1100px;
 }
+.section-inner-div {
+ margin-bottom: 75px;
+}
 .section-label {
  font-size: 15px;
  font-weight: 700;
@@ -397,6 +374,13 @@ section {
  letter-spacing: -1px;
  font-size: clamp(30px, 4vw, 46px);
 }
+.section-subtitle {
+ font-weight: 400;
+ line-height: 1.5;
+ margin-bottom: 16px;
+ letter-spacing: -0.5px;
+ font-size: clamp(15px, 2vw, 20px);
+}
 .section-sub {
  font-size: 19px;
  line-height: 1.7;
@@ -411,8 +395,8 @@ section {
  gap: 72px;
  padding: 0px;
  display: grid;
- margin-top: 64px;
- align-items: flex-start;
+ margin-top: 75px;
+ align-items: stretch;
  grid-template-columns: 1fr 1fr;
 }
 .about-text p {
@@ -422,10 +406,13 @@ section {
  color: var(--muted);
 }
 .values {
- gap: 12px;
- display: flex;
- margin-top: 16px;
- flex-direction: column;
+ gap: 14px;
+ height: 100%;
+ display: grid;
+ grid-template-rows: repeat(3, 1fr);
+ justify-content: stretch;
+ align-content: space-between;
+ position: relative;
 }
 .value-item {
  gap: 14px;
@@ -472,12 +459,16 @@ section {
  color: var(--muted);
 }
 .about-visual {
+ gap: 15px;
+ display: grid;
  position: relative;
+ justify-content: stretch;
+ grid-template-columns: 1fr;
+ align-content: space-between;
 }
 .about-card {
  padding: 28px;
  border-radius: 16px;
- margin-bottom: 14px;
  background: var(--dark3);
  border: 1px solid var(--border);
 }
@@ -504,7 +495,6 @@ section {
  font-weight: 600;
  color: var(--or2);
  padding: 4px 12px;
- border-radius: 100px;
  letter-spacing: .3px;
  border: 1px solid var(--border2);
  background: rgba(70, 114, 254, .1);
