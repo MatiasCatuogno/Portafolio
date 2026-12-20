@@ -1,0 +1,23 @@
+{
+ "version": "1.0.0",
+ "name": "matias-catuogno",
+ "author": "Matias Ezequiel Catuogno",
+ "description": "Portfolio personal de Matías Catuogno, Software Developer",
+ "license": "ISC",
+ "main": "index.js",
+ "keywords": [
+  "Matías Catuogno",
+  "Software Developer",
+  "Desarrollador de software",
+  "Portfolio",
+  "Desarrollo web",
+  "Boulogne Sur Mer",
+  "Buenos Aires"
+ ],
+ "scripts": {
+  "test": "echo \"Error: no test specified\" && exit 1"
+ },
+ "repository": {
+  "url": "https://github.com/matiascatuogno/Portafolio.git"
+ }
+}

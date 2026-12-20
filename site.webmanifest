@@ -1,0 +1,79 @@
+{
+ "id": "/",
+ "lang": "es-AR",
+ "name": "Matías Catuogno | Software Developer",
+ "short_name": "Matías Catuogno",
+ "description": "Portfolio personal de Matías Catuogno, Software Developer",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#ffa500",
+ "orientation": "any",
+ "categories": ["business", "portfolio", "developer"],
+ "icons": [
+  {
+   "src": "/assets/icon/icon_192px.webp",
+   "sizes": "192x192",
+   "type": "image/webp",
+   "purpose": "any"
+  },
+  {
+   "src": "/assets/icon/icon_512px.webp",
+   "sizes": "512x512",
+   "type": "image/webp",
+   "purpose": "any"
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "/assets/web/web_1.webp",
+   "sizes": "1920x1080",
+   "label": "Inicio del portfolio",
+   "type": "image/webp",
+   "form_factor": "wide"
+  },
+  {
+   "src": "/assets/web/web_2.webp",
+   "sizes": "1920x1080",
+   "label": "Sección de proyectos",
+   "type": "image/webp",
+   "form_factor": "wide"
+  },
+  {
+   "src": "/assets/web/web_3.webp",
+   "sizes": "1920x1080",
+   "label": "Sección de proyectos",
+   "type": "image/webp",
+   "form_factor": "wide"
+  },
+  {
+   "src": "/assets/web/web_4.webp",
+   "sizes": "1920x1080",
+   "label": "Sección de proyectos y habilidades",
+   "type": "image/webp",
+   "form_factor": "wide"
+  },
+  {
+   "src": "/assets/web/web_5.webp",
+   "sizes": "1920x1080",
+   "label": "Sección de habilidades y acerca de mí",
+   "type": "image/webp",
+   "form_factor": "wide"
+  },
+  {
+   "src": "/assets/web/web_6.webp",
+   "sizes": "1920x1080",
+   "label": "Sección de acerca de mí y contacto",
+   "type": "image/webp",
+   "form_factor": "wide"
+  },
+  {
+   "src": "/assets/web/web_7.webp",
+   "sizes": "1920x1080",
+   "label": "Sección de contacto",
+   "type": "image/webp",
+   "form_factor": "wide"
+  }
+ ]
+}
