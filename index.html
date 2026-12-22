@@ -31,6 +31,7 @@
 <!-- Iconos (lazy-load no bloqueante) -->
  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css" media="print" onload="this.onload=null;this.media='all'" />
  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css"></noscript>
+ <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
 <!-- CSS Crítico Inline -->
  <style>*{margin:0px;padding:0px;box-sizing:border-box;}html{scroll-behavior:smooth;}body{font-family:'Outfit',sans-serif;background:var(--dark);color:var(--text);overflow-x:hidden;line-height:1.6;}.btn,.form-group input,.form-group textarea,.btn-submit{font-family:'Outfit',sans-serif;}.review-quote{font-family:Georgia, serif;}</style>
 <!-- Custom Css -->
@@ -68,13 +69,13 @@
     <span class="nlogo-name">Matías Catuogno</span>
    </a>
    <ul class="nlinks">
-    <li><a href="#projects">Proyectos</a></li>
-    <li><a href="#skills">Habilidades</a></li>
     <li><a href="#about">¿Quién Soy?</a></li>
+    <li><a href="#skills">Habilidades</a></li>
+    <li><a href="#projects">Proyectos</a></li>
     <li><a href="#contact">Contacto</a></li>
    </ul>
    <div class="ncta">
-    <a href="assets/cv/Matias-Catuogno-CV.pdf" class="btn btn-cv" download>Descargar CV</a>
+    <a href="./assets/cv/Matias-Catuogno-CV.pdf" class="btn btn-cv" download>Descargar CV</a>
    </div>
   </nav>
 <!-- MENU-BTN -->
@@ -90,8 +91,8 @@
       </a>
      </li>
      <li class="nav-bar-li">
-      <a href="#projects" class="nav-bar-a">
-       <i class="fa-solid fa-code" aria-hidden="true"></i>Proyectos
+      <a href="#about" class="nav-bar-a">
+       <i class="fas fa-user" aria-hidden="true"></i>¿Quién Soy?
       </a>
      </li>
      <li class="nav-bar-li">
@@ -100,8 +101,13 @@
       </a>
      </li>
      <li class="nav-bar-li">
-      <a href="#about" class="nav-bar-a">
-       <i class="fas fa-user" aria-hidden="true"></i>¿Quién Soy?
+      <a href="#projects" class="nav-bar-a">
+       <i class="fa-solid fa-code" aria-hidden="true"></i>Proyectos
+      </a>
+     </li>
+     <li class="nav-bar-li">
+      <a href="./assets/cv/Matias-Catuogno-CV.pdf" class="nav-bar-a" download>
+       <i class="fa-solid fa-download" aria-hidden="true"></i>Descargar CV
       </a>
      </li>
      <li class="nav-bar-li">
@@ -152,85 +158,68 @@
     <p class="stat-label">Ubicación</p>
    </article>
   </section>
-  <div class="divider"></div>
-<!-- PROJECTS -->
-  <section class="projects" id="projects">
+ <div class="divider"></div>
+<!-- ABOUT -->
+  <section class="about" id="about">
    <article class="section-inner">
-    <p class="section-label">Trabajo seleccionado</p>
-    <h2 class="section-title">Clientes</h2>
-    <p class="section-sub">Una selección de trabajos hechos para clientes.</p>
-    <section class="projects-grid">
-     <a class="project-card" href="https://mcsolutions-chi.vercel.app/" target="_blank" rel="noopener noreferrer">
-      <img class="project-preview" src="./assets/img/projects/mc-solutions.webp" alt="Sitio web de MC Solutions para servicios informáticos y soporte técnico" loading="lazy" width="1600" height="900" />
-      <div class="project-content">
-       <h3 class="project-title">MC Solutions | Soluciones Informáticas</h3>
-       <p class="project-desc">Ofrecemos servicio técnico especializado en reparación de computadoras, desarrollo web y soporte IT. Soluciones informáticas, mantenimiento de equipos y asesoramiento tecnológico. </p>
-      </div>
-     </a>
-     <a class="project-card" href="https://www.itp-company.com.ar" target="_blank" rel="noopener noreferrer">
-      <img class="project-preview" src="./assets/img/projects/itp-company.webp" alt="Sitio web de ITP Company especializado en mudanzas de laboratorios" loading="lazy" width="1600" height="900" />
-      <div class="project-content">
-       <h3 class="project-title">Itp-Company | Mudanzas Personalizadas de Laboratorio</h3>
-       <p class="project-desc">Especialistas en mudanzas de laboratorios. Trasladamos equipos con máxima seguridad y profesionalismo. Más de 200 clientes confían en ITP Company.</p>
-      </div>
-     </a>
-     <a class="project-card" href="https://www.cerbelu.com.ar" target="_blank" rel="noopener noreferrer">
-      <img class="project-preview" src="./assets/img/projects/cerbelu.webp" alt="Sitio web de Cerbelu para losas premoldeadas de hormigón" loading="lazy" width="1600" height="900" />
-      <div class="project-content">
-       <h3 class="project-title">Cerbelu | Losas Premoldeadas de Hormigón</h3>
-       <p class="project-desc">Fabricante de losas de hormigón premoldeadas para techos y entrepisos, 30 años de trayectoria. Losas con cielorraso terminado con núcleo de poliestireno</p>
-      </div>
-     </a>
-    </section>
-    <br>
-    <h2 class="section-title">Proyectos</h2>
-    <h3 class="section-subtitle">Frontend</h3>
-    <p class="section-sub">Interfaces web desarrolladas con JavaScript y React para practicar experiencias dinámicas, accesibles y adaptables.</p>
-    <section class="projects-grid">
-     <a class="project-card" href="https://matiascatuogno.github.io/Tic-Tac-Toe/" target="_blank" rel="noopener noreferrer">
-      <img class="project-preview" src="./assets/img/projects/tic-tac-toe.webp" alt="Juego de Tic Tac Toe desarrollado con React" loading="lazy" width="1600" height="900" />
-      <div class="project-content">
-       <h3 class="project-title">Tic Tac Toe</h3>
-       <p class="project-desc">Juego clásico de Tic Tac Toe implementado en React</p>
-      </div>
-     </a>
-     <a class="project-card" href="https://matiascatuogno.github.io/Buscador-De-Peliculas/" target="_blank" rel="noopener noreferrer">
-      <img class="project-preview" src="./assets/img/projects/buscador-peliculas.webp" alt="Aplicación web para buscar películas y consultar sus descripciones" loading="lazy" width="1600" height="900" />
-      <div class="project-content">
-       <h3 class="project-title">Buscador de Películas</h3>
-       <p class="project-desc">Aplicación para buscar películas y sus descripciones basados en sus nombres.</p>
-      </div>
-     </a>
-     <a class="project-card" href="https://divisaconverter.vercel.app/" target="_blank" rel="noopener noreferrer">
-      <img class="project-preview" src="./assets/img/projects/divisa-converter.webp" alt="Conversor de divisas con cotizaciones actualizadas" loading="lazy" width="1600" height="900" />
-      <div class="project-content">
-       <h3 class="project-title">Divisa Converter | Conversor de Monedas</h3>
-       <p class="project-desc">Aplicación web para convertir entre diferentes monedas en tiempo real. Con una interfaz intuitiva y datos actualizados constantemente.</p>
-      </div>
-     </a>
-    </section>
-    <br>
-    <h3 class="section-subtitle">Backend</h3>
-    <p class="section-sub">APIs y servicios desarrollados con Node.js para gestionar datos, autenticación y operaciones entre servidor e interfaz.</p>
-    <section class="projects-grid">
-     <a class="project-card" href="https://commerceflow-igk6.onrender.com/" target="_blank" rel="noopener noreferrer">
-      <img class="project-preview" src="./assets/img/projects/commerce-flow.webp" alt="API de ecommerce con autenticación JWT y gestión de compras" loading="lazy" width="1920" height="1080" />
-      <div class="project-content">
-       <h3 class="project-title">API Ecommerce | Backend con JWT</h3>
-       <p class="project-desc">API REST para un ecommerce de tecnología y electrodomésticos. Incluye autenticación JWT, consulta de stock en tiempo real y registro de compras mediante cuentas de usuario.</p>
-      </div>
-     </a>
-     <a class="project-card" href="https://api-products-catalog.onrender.com/" target="_blank" rel="noopener noreferrer">
-      <img class="project-preview" src="./assets/img/projects/api-products-catalog.webp" alt="API REST para gestionar el catálogo de productos de un comercio electrónico" loading="lazy" width="1600" height="901" />
-      <div class="project-content">
-       <h3 class="project-title">API Products-Catalog</h3>
-       <p class="project-desc">API para la gestión de productos de comercio electrónico, con operaciones disponibles y visualización de datos en tiempo real.</p>
-      </div>
-     </a>
+    <div class="section-inner-div">
+     <p class="section-label">Sobre mí</p>
+     <h2 class="section-title">¿Quién soy?</h2>
+     <div class="about-text">
+      <p>Soy Matías Catuogno, Software Developer Full-Stack, formado en Coderhouse y especializado en el stack MERN. Desarrollo aplicaciones web para clientes y proyectos propios, integrando interfaces dinámicas, APIs REST y bases de datos.</p>
+      <p>Participo desde el análisis y el diseño hasta la programación y la publicación. Busco colaborar en equipos profesionales donde pueda aportar soluciones claras, seguir creciendo y asumir nuevos desafíos tecnológicos.</p>
+     </div>
+    </div>
+    <section class="about-grid">
+     <div class="about-text">
+      <article class="values">
+       <div class="value-item">
+        <div class="value-icon">
+         <i class="fa-solid fa-eye" aria-hidden="true"></i>
+        </div>
+        <div>
+         <div class="value-name">Aprendizaje constante</div>
+         <div class="value-desc">Actualizo mis conocimientos mediante cursos y práctica, aplicando cada aprendizaje en nuevos proyectos.</div>
+        </div>
+       </div>
+       <div class="value-item">
+        <div class="value-icon">
+         <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+        </div>
+        <div>
+         <div class="value-name">Soluciones prácticas</div>
+         <div class="value-desc">Analizo los requerimientos para convertir cada necesidad en una solución clara, útil y fácil de mantener.</div>
+        </div>
+       </div>
+       <div class="value-item">
+        <div class="value-icon">
+         <i class="fa-solid fa-handshake" aria-hidden="true"></i>
+        </div>
+        <div>
+         <div class="value-name">Colaboración profesional</div>
+         <div class="value-desc">Promuevo una comunicación clara y escucho distintas ideas para coordinar avances y alcanzar buenos resultados.</div>
+        </div>
+       </div>
+      </article>
+     </div>
+     <aside class="about-visual">
+      <article class="about-card">
+       <h3 class="about-card-title">ENFOQUE DE TRABAJO</h3>
+       <p class="about-card-text">Participo en todo el proceso: entiendo el problema, diseño la solución, desarrollo la aplicación y coordino su publicación.</p>
+      </article>
+      <article class="about-card">
+       <h3 class="about-card-title">FORMACIÓN</h3>
+       <p class="about-card-text">Me formé en desarrollo web en Coderhouse y complemento mi formación con cursos, práctica personal y trabajos para clientes.</p>
+      </article>
+      <article class="about-card">
+       <h3 class="about-card-title">OBJETIVO PROFESIONAL</h3>
+       <p class="about-card-text">Busco seguir creciendo como desarrollador Junior y aportar valor en proyectos que impliquen aprendizaje y nuevos desafíos.</p>
+      </article>
+     </aside>
     </section>
    </article>
   </section>
-  <div class="divider"></div>
+ <div class="divider"></div>
 <!-- SKILLS -->
   <section class="skills" id="skills">
    <article class="section-inner">
@@ -301,68 +290,268 @@
     </section>
    </article>
   </section>
-  <div class="divider"></div>
-  <!-- ABOUT -->
-  <section class="about" id="about">
+ <div class="divider"></div>
+<!-- PROJECTS -->
+  <section class="projects" id="projects">
    <article class="section-inner">
-    <div class="section-inner-div">
-     <p class="section-label">Sobre mí</p>
-     <h2 class="section-title">¿Quién soy?</h2>
-     <div class="about-text">
-      <p>Soy Matías Catuogno, Software Developer Full-Stack, formado en Coderhouse y especializado en el stack MERN. Desarrollo aplicaciones web para clientes y proyectos propios, integrando interfaces dinámicas, APIs REST y bases de datos.</p>
-      <p>Participo desde el análisis y el diseño hasta la programación y la publicación. Busco colaborar en equipos profesionales donde pueda aportar soluciones claras, seguir creciendo y asumir nuevos desafíos tecnológicos.</p>
-     </div>
-    </div>
-    <section class="about-grid">
-     <div class="about-text">
-      <article class="values">
-       <div class="value-item">
-        <div class="value-icon">
-         <i class="fa-solid fa-eye" aria-hidden="true"></i>
-        </div>
-        <div>
-         <div class="value-name">Aprendizaje constante</div>
-         <div class="value-desc">Actualizo mis conocimientos mediante cursos y práctica, aplicando cada aprendizaje en nuevos proyectos.</div>
-        </div>
-       </div>
-       <div class="value-item">
-        <div class="value-icon">
-         <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
-        </div>
-        <div>
-         <div class="value-name">Soluciones prácticas</div>
-         <div class="value-desc">Analizo los requerimientos para convertir cada necesidad en una solución clara, útil y fácil de mantener.</div>
+    <p class="section-label">Trabajo seleccionado</p>
+    <h2 class="section-title">Clientes</h2>
+    <p class="section-sub">Una selección de trabajos hechos para clientes.</p>
+    <section class="projects-grid">
+     <article class="project-card">
+      <a class="project-main-link" href="https://mcsolutions-chi.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Abrir sitio web de MC Solutions">
+       <img class="project-preview" src="./assets/img/projects/mc-solutions.webp" alt="Sitio web de MC Solutions para servicios informáticos y soporte técnico" loading="lazy" width="1600" height="900" />
+       <div class="project-content">
+        <h3 class="project-title">MC Solutions | Soluciones Informáticas</h3>
+        <p class="project-desc">Ofrecemos servicio técnico especializado en reparación de computadoras, desarrollo web y soporte IT. Soluciones informáticas, mantenimiento de equipos y asesoramiento tecnológico.</p>
+        <div class="project-tech" aria-label="Tecnologías implementadas">
+         <span class="tech-tag">
+          <i class="devicon-html5-plain colored"></i>HTML5
+         </span>
+         <span class="tech-tag">
+          <i class="devicon-css3-plain colored"></i>CSS3
+         </span>
+         <span class="tech-tag">
+          <i class="devicon-javascript-plain colored"></i>JavaScript
+         </span>
+         <span class="tech-tag">
+          <i class="devicon-php-plain colored"></i>PHP
+         </span>
         </div>
        </div>
-       <div class="value-item">
-        <div class="value-icon">
-         <i class="fa-solid fa-handshake" aria-hidden="true"></i>
-        </div>
-        <div>
-         <div class="value-name">Colaboración profesional</div>
-         <div class="value-desc">Promuevo una comunicación clara y escucho distintas ideas para coordinar avances y alcanzar buenos resultados.</div>
+      </a>
+      <div class="project-actions">
+       <a class="project-action project-action-link" href="https://mcsolutions-chi.vercel.app/" target="_blank" rel="noopener noreferrer">
+        <i class="fa-solid fa-arrow-up-right-from-square"></i>Link
+       </a>
+       <a class="project-action project-action-code" href="https://github.com/MatiasCatuogno/MC-Solutions" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-github"></i>Código
+       </a>
+      </div>
+     </article>
+     <article class="project-card">
+      <a class="project-main-link" href="https://www.itp-company.com.ar" target="_blank" rel="noopener noreferrer" aria-label="Abrir sitio web de ITP Company">
+       <img class="project-preview" src="./assets/img/projects/itp-company.webp" alt="Sitio web de ITP Company especializado en mudanzas de laboratorios" loading="lazy" width="1600" height="900" />
+       <div class="project-content">
+        <h3 class="project-title">Itp-Company | Mudanzas Personalizadas de Laboratorio</h3>
+        <p class="project-desc">Especialistas en mudanzas de laboratorios. Trasladamos equipos con máxima seguridad y profesionalismo. Más de 200 clientes confían en ITP Company.</p>
+        <div class="project-tech" aria-label="Tecnologías implementadas">
+         <span class="tech-tag">
+          <i class="devicon-html5-plain colored"></i>HTML5
+         </span>
+         <span class="tech-tag">
+          <i class="devicon-css3-plain colored"></i>CSS3
+         </span>
+         <span class="tech-tag">
+          <i class="devicon-javascript-plain colored"></i>JavaScript
+         </span>
+         <span class="tech-tag">
+          <i class="devicon-php-plain colored"></i>PHP
+         </span>
         </div>
        </div>
-      </article>
-     </div>
-     <aside class="about-visual">
-      <article class="about-card">
-       <h3 class="about-card-title">ENFOQUE DE TRABAJO</h3>
-       <p class="about-card-text">Participo en todo el proceso: entiendo el problema, diseño la solución, desarrollo la aplicación y coordino su publicación.</p>
-      </article>
-      <article class="about-card">
-       <h3 class="about-card-title">FORMACIÓN</h3>
-       <p class="about-card-text">Me formé en desarrollo web en Coderhouse y complemento mi formación con cursos, práctica personal y trabajos para clientes.</p>
-      </article>
-      <article class="about-card">
-       <h3 class="about-card-title">OBJETIVO PROFESIONAL</h3>
-       <p class="about-card-text">Busco seguir creciendo como desarrollador Junior y aportar valor en proyectos que impliquen aprendizaje y nuevos desafíos.</p>
-      </article>
-     </aside>
+      </a>
+      <div class="project-actions">
+       <a class="project-action project-action-link" href="https://www.itp-company.com.ar" target="_blank" rel="noopener noreferrer">
+        <i class="fa-solid fa-arrow-up-right-from-square"></i>Link
+       </a>
+       <a class="project-action project-action-code" href="https://github.com/MatiasCatuogno/Itp-Company" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-github"></i>Código
+       </a>
+      </div>
+     </article>
+     <article class="project-card">
+      <a class="project-main-link" href="https://www.cerbelu.com.ar" target="_blank" rel="noopener noreferrer" aria-label="Abrir sitio web de Cerbelu">
+       <img class="project-preview" src="./assets/img/projects/cerbelu.webp" alt="Sitio web de Cerbelu para losas premoldeadas de hormigón" loading="lazy" width="1600" height="900" />
+       <div class="project-content">
+        <h3 class="project-title">Cerbelu | Losas Premoldeadas de Hormigón</h3>
+        <p class="project-desc">Fabricante de losas de hormigón premoldeadas para techos y entrepisos, 30 años de trayectoria. Losas con cielorraso terminado con núcleo de poliestireno</p>
+        <div class="project-tech" aria-label="Tecnologías implementadas">
+         <span class="tech-tag">
+          <i class="devicon-html5-plain colored"></i>HTML5
+         </span>
+         <span class="tech-tag">
+          <i class="devicon-css3-plain colored"></i>CSS3
+         </span>
+         <span class="tech-tag">
+          <i class="devicon-javascript-plain colored"></i>JavaScript
+         </span>
+         <span class="tech-tag">
+          <i class="devicon-php-plain colored"></i>PHP
+         </span>
+        </div>
+       </div>
+      </a>
+      <div class="project-actions">
+       <a class="project-action project-action-link" href="https://www.cerbelu.com.ar" target="_blank" rel="noopener noreferrer">
+        <i class="fa-solid fa-arrow-up-right-from-square"></i>Link
+       </a>
+       <a class="project-action project-action-code" href="https://github.com/MatiasCatuogno/Cerbelu" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-github"></i>Código
+       </a>
+      </div>
+     </article>
+    </section>
+    <br>
+    <h2 class="section-title">Proyectos</h2>
+    <h3 class="section-subtitle">Frontend</h3>
+    <p class="section-sub">Interfaces web desarrolladas con JavaScript y React para practicar experiencias dinámicas, accesibles y adaptables.</p>
+    <section class="projects-grid">
+     <article class="project-card">
+      <a class="project-main-link" href="https://matiascatuogno.github.io/Tic-Tac-Toe/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Tic Tac Toe">
+       <img class="project-preview" src="./assets/img/projects/tic-tac-toe.webp" alt="Juego de Tic Tac Toe desarrollado con React" loading="lazy" width="1600" height="900" />
+       <div class="project-content">
+        <h3 class="project-title">Tic Tac Toe</h3>
+        <p class="project-desc">Juego clásico de Tic Tac Toe implementado en React</p>
+        <div class="project-tech" aria-label="Tecnologías implementadas">
+         <span class="tech-tag">
+          <i class="devicon-react-original colored"></i>React.js
+         </span>
+         <span class="tech-tag">
+          <i class="devicon-vitejs-original colored"></i>Vite
+         </span>
+         <span class="tech-tag">
+          <i class="devicon-tailwindcss-original colored"></i>Tailwind CSS
+         </span>
+        </div>
+       </div>
+      </a>
+      <div class="project-actions">
+       <a class="project-action project-action-link" href="https://matiascatuogno.github.io/Tic-Tac-Toe/" target="_blank" rel="noopener noreferrer">
+        <i class="fa-solid fa-arrow-up-right-from-square"></i>Link
+       </a>
+       <a class="project-action project-action-code" href="https://github.com/MatiasCatuogno/Tic-Tac-Toe" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-github"></i>Código
+       </a>
+      </div>
+     </article>
+     <article class="project-card">
+      <a class="project-main-link" href="https://matiascatuogno.github.io/Buscador-De-Peliculas/" target="_blank" rel="noopener noreferrer" aria-label="Abrir buscador de películas">
+       <img class="project-preview" src="./assets/img/projects/buscador-peliculas.webp" alt="Aplicación web para buscar películas y consultar sus descripciones" loading="lazy" width="1600" height="900" />
+       <div class="project-content">
+        <h3 class="project-title">Buscador de Películas</h3>
+        <p class="project-desc">Aplicación para buscar películas y sus descripciones basados en sus nombres.</p>
+        <div class="project-tech" aria-label="Tecnologías implementadas">
+         <span class="tech-tag">
+          <i class="devicon-react-original colored"></i>React.js
+         </span>
+         <span class="tech-tag">
+          <i class="devicon-vitejs-original colored"></i>Vite
+         </span>
+         <span class="tech-tag">
+          <i class="devicon-css3-plain colored"></i>
+         </span>
+        </div>
+       </div>
+      </a>
+      <div class="project-actions">
+       <a class="project-action project-action-link" href="https://matiascatuogno.github.io/Buscador-De-Peliculas/" target="_blank" rel="noopener noreferrer">
+        <i class="fa-solid fa-arrow-up-right-from-square"></i>Link
+       </a>
+       <a class="project-action project-action-code" href="https://github.com/MatiasCatuogno/Buscador-De-Peliculas" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-github"></i>Código
+       </a>
+      </div>
+     </article>
+     <article class="project-card">
+      <a class="project-main-link" href="https://divisaconverter.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Abrir Divisa Converter">
+       <img class="project-preview" src="./assets/img/projects/divisa-converter.webp" alt="Conversor de divisas con cotizaciones actualizadas" loading="lazy" width="1600" height="900" />
+       <div class="project-content">
+        <h3 class="project-title">Divisa Converter | Conversor de Monedas</h3>
+        <p class="project-desc">Aplicación web para convertir entre diferentes monedas en tiempo real. Con una interfaz intuitiva y datos actualizados constantemente.</p>
+        <div class="project-tech" aria-label="Tecnologías implementadas">
+         <span class="tech-tag">
+          <i class="devicon-javascript-plain colored"></i>JavaScript
+         </span>
+         <span class="tech-tag">
+          <i class="devicon-html5-plain colored"></i>HTML5
+         </span>
+         <span class="tech-tag">
+          <i class="devicon-css3-plain colored"></i>CSS3
+         </span>
+        </div>
+       </div>
+      </a>
+      <div class="project-actions">
+       <a class="project-action project-action-link" href="https://divisaconverter.vercel.app/" target="_blank" rel="noopener noreferrer">
+        <i class="fa-solid fa-arrow-up-right-from-square"></i>Link
+       </a>
+       <a class="project-action project-action-code" href="https://github.com/MatiasCatuogno/Divisa-Converter" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-github"></i>Código
+       </a>
+      </div>
+     </article>
+    </section>
+    <br>
+    <h3 class="section-subtitle">Backend</h3>
+    <p class="section-sub">APIs y servicios desarrollados con Node.js para gestionar datos, autenticación y operaciones entre servidor e interfaz.</p>
+    <section class="projects-grid">
+     <article class="project-card">
+      <a class="project-main-link" href="https://commerceflow-igk6.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="Abrir API Ecommerce">
+       <img class="project-preview" src="./assets/img/projects/commerce-flow.webp" alt="API de ecommerce con autenticación JWT y gestión de compras" loading="lazy" width="1920" height="1080" />
+       <div class="project-content">
+        <h3 class="project-title">API Ecommerce | Backend con JWT</h3>
+        <p class="project-desc">API REST para un ecommerce de tecnología y electrodomésticos. Incluye autenticación JWT, consulta de stock en tiempo real y registro de compras mediante cuentas de usuario.</p>
+        <div class="project-tech" aria-label="Tecnologías implementadas">
+         <span class="tech-tag">
+          <i class="devicon-nodejs-plain colored"></i>Node.js
+         </span>
+         <span class="tech-tag">
+          <i class="devicon-express-original"></i>Express.js
+         </span>
+         <span class="tech-tag">
+          <i class="devicon-mongodb-plain colored"></i>MongoDB
+         </span>
+         <span class="tech-tag">
+          <i class="devicon-handlebars-original"></i>Handlebars
+         </span>
+        </div>
+       </div>
+      </a>
+      <div class="project-actions">
+       <a class="project-action project-action-link" href="https://commerceflow-igk6.onrender.com/" target="_blank" rel="noopener noreferrer">
+        <i class="fa-solid fa-arrow-up-right-from-square"></i>Link
+       </a>
+       <a class="project-action project-action-code" href="https://github.com/MatiasCatuogno/Api-Commerce-Flow" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-github"></i>Código
+       </a>
+      </div>
+     </article>
+     <article class="project-card">
+      <a class="project-main-link" href="https://api-products-catalog.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="Abrir API Products-Catalog">
+       <img class="project-preview" src="./assets/img/projects/api-products-catalog.webp" alt="API REST para gestionar el catálogo de productos de un comercio electrónico" loading="lazy" width="1600" height="901" />
+       <div class="project-content">
+        <h3 class="project-title">API Products-Catalog</h3>
+        <p class="project-desc">API para la gestión de productos de comercio electrónico, con operaciones disponibles y visualización de datos en tiempo real.</p>
+        <div class="project-tech" aria-label="Tecnologías implementadas">
+         <span class="tech-tag">
+          <i class="devicon-nodejs-plain colored"></i>Node.js
+         </span>
+         <span class="tech-tag">
+          <i class="devicon-express-original"></i>Express.js
+         </span>
+         <span class="tech-tag">
+          <i class="devicon-mongodb-plain colored"></i>MongoDB
+         </span>
+         <span class="tech-tag">
+          <i class="devicon-handlebars-original"></i>Handlebars
+         </span>
+        </div>
+       </div>
+      </a>
+      <div class="project-actions">
+       <a class="project-action project-action-link" href="https://api-products-catalog.onrender.com/" target="_blank" rel="noopener noreferrer">
+        <i class="fa-solid fa-arrow-up-right-from-square"></i>Link
+       </a>
+       <a class="project-action project-action-code" href="https://github.com/MatiasCatuogno/Api-Products-Catalog" target="_blank" rel="noopener noreferrer">
+        <i class="fa-brands fa-github"></i>Código
+       </a>
+      </div>
+     </article>
     </section>
    </article>
   </section>
-  <div class="divider"></div>
+ <div class="divider"></div>
 <!-- CONTACT -->
   <section class="contact" id="contact">
    <article class="section-inner">
@@ -414,18 +603,20 @@
     <aside class="footer-links">
      <h3>Navegación</h3>
      <ul>
-      <li><a href="#projects">Proyectos</a></li>
-      <li><a href="#skills">Habilidades</a></li>
       <li><a href="#about">¿Quién soy?</a></li>
+      <li><a href="./assets/cv/Matias-Catuogno-CV.pdf" download>Descargar CV</a></li>
+      <li><a href="#skills">Habilidades</a></li>
+      <li><a href="#projects">Proyectos</a></li>
       <li><a href="#contact">Contacto</a></li>
      </ul>
     </aside>
     <aside class="footer-links">
      <h3>Portfolio</h3>
      <ul>
-      <li><a href="#projects">Proyectos</a></li>
-      <li><a href="#skills">Tecnologías</a></li>
       <li><a href="#about">Formación</a></li>
+      <li><a href="./assets/cv/Matias-Catuogno-CV.pdf" download>Descargar CV</a></li>
+      <li><a href="#skills">Tecnologías</a></li>
+      <li><a href="#projects">Proyectos</a></li>
       <li><a href="#contact">Contacto</a></li>
      </ul>
     </aside>
