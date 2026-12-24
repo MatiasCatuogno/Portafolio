@@ -20,6 +20,13 @@ body {
   linear-gradient(145deg, #06080d 0%, #090d18 52%, #06080d 100%);
  background-attachment: fixed;
 }
+body.menu-open {
+ overflow: hidden;
+}
+body.menu-open main,
+body.menu-open footer {
+ visibility: hidden;
+}
 body::before {
  content: '';
  position: fixed;
@@ -52,7 +59,10 @@ body::after {
   radial-gradient(ellipse at 12% 20%, rgba(70, 114, 254, 0.10), transparent 32%),
   radial-gradient(ellipse at 88% 68%, rgba(42, 79, 212, 0.08), transparent 35%);
 }
-body > header,
+body > header {
+ position: fixed;
+ z-index: 9999;
+}
 body > main,
 body > footer {
  position: relative;
@@ -94,7 +104,7 @@ header {
  left: 0px;
  right: 0px;
  height: 64px;
- z-index: 1200;
+ z-index: 4000;
  position: fixed;
  align-items: center;
  background: transparent;
@@ -208,7 +218,7 @@ a:focus-visible {
  top: 18px;
  left: 25px;
  width: 34px;
- z-index: 1500;
+ z-index: 4002;
  display: none;
  cursor: pointer;
  position: fixed;
@@ -221,10 +231,12 @@ a:focus-visible {
 .top-bun, .stuffing, .bottom-bun {
  width: 100%;
  height: 1px;
- z-index: 1103;
+ z-index: 10003;
  display: block;
  position: relative;
- background: white;
+ background: #FFFFFF !important;
+ opacity: 1 !important;
+ visibility: visible !important;
  border-radius: 50px;
  transition: all 0.5s;
 }
@@ -241,17 +253,26 @@ a:focus-visible {
  width: 50%;
  transform: rotate(45deg) translateX(-6px);
 }
+.nav-bar {
+ position: fixed;
+ inset: 0;
+ z-index: 10000;
+ pointer-events: none;
+}
 .nav-bar ul.nav-bar-ul {
  top: 0px;
  gap: 0px;
  left: 0px;
- width: 60%;
+ width: 100%;
  margin: 0px;
  height: 100vh;
+ height: 100dvh;
+ min-height: 100%;
  display: flex;
- z-index: 1000;
+ z-index: 10000;
  position: fixed;
- max-width: 420px;
+ inset: 0;
+ max-width: none;
  list-style: none;
  pointer-events: none;
  flex-direction: column;
@@ -264,7 +285,10 @@ a:focus-visible {
 .nav-bar ul.nav-bar-ul.show {
  pointer-events: auto;
  transform: translateX(0);
- box-shadow: 6px 0 18px rgba(0,0,0,0.5);
+ background: #06080d;
+ opacity: 1;
+ box-shadow: none;
+ border-right: none;
 }
 .nav-bar-ul {
  gap: 6px;
@@ -716,6 +740,12 @@ section {
 }
 .tech-tag i {
  font-size: 16px;
+}
+.tech-tag .vite-icon {
+ width: 16px;
+ height: 16px;
+ display: block;
+ flex-shrink: 0;
 }
 .project-title {
  font-size: 18px;
@@ -1282,6 +1312,21 @@ footer {
  .menu-btn {
   display: block;
  }
+ .menu-btn {
+  z-index: 10002;
+ }
+ .hero {
+  height: 100svh;
+  min-height: 100svh;
+  padding: 88px 16px;
+ }
+ .hero-content {
+  transform: none;
+ }
+ .nav-bar ul.nav-bar-ul {
+  width: 100%;
+  max-width: none;
+ }
  .project-actions {
   padding: 0 20px 20px;
  }
@@ -1342,7 +1387,12 @@ footer {
 }
 @media screen and (max-width: 480px) {
  .hero {
-  padding: 56px 16px 40px;
+  height: 100svh;
+  min-height: 100svh;
+  padding: 72px 16px;
+ }
+ .hero-content {
+  transform: none;
  }
  .btn, .btn-lg {
   font-size: 14px;

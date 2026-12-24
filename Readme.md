@@ -2,7 +2,7 @@
 
 Portafolio personal de Matías Catuogno, desarrollado para presentar mis proyectos, habilidades técnicas, formación y perfil profesional como desarrollador de software Full-Stack.
 
-Sitio publicado: https://www.matiascatuogno.com.ar/
+Sitio publicado: https://matiascatuogno.github.io/Portafolio/
 
 ## Sobre mí
 
@@ -41,11 +41,3 @@ Mi objetivo profesional es crecer dentro de equipos de desarrollo, participar en
 - Divisa Converter
 - CommerceFlow API
 - API Products Catalog
-
-## Instalación local
-
-El sitio requiere un servidor con PHP:
-
-```bash
-cd MatiasCatuogno
-php -S localhost:8000

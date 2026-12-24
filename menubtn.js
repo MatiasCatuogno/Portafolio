@@ -1,75 +1,65 @@
 document.addEventListener("DOMContentLoaded", () => {
  const menuBtn = document.getElementById("menu-btn");
-
  if (!menuBtn) return;
 
- const nav = menuBtn.querySelector(".nav-bar") || document.querySelector(".nav-bar");
- const ul = nav ? nav.querySelector(".nav-bar-ul") : document.querySelector(".nav-bar-ul");
+ const nav = menuBtn.querySelector(".nav-bar");
+ const ul = nav?.querySelector(".nav-bar-ul");
  const layers = menuBtn.querySelectorAll("span");
  const header = document.querySelector("header");
  const menuDesktop = document.querySelector(".menu-desktop");
 
- function setNavInert(inert) {
-  if (!nav) return;
-  if ('inert' in nav) {
-   nav.inert = inert;
-  } else {
-   const focusables = nav.querySelectorAll('a, button, input, textarea, select, [tabindex]');
-   focusables.forEach(el => {
-    if (inert) {
-     if (el.hasAttribute('tabindex')) el.dataset.prevTab = el.getAttribute('tabindex');
-     el.setAttribute('tabindex', '-1');
-    } else {
-     if (el.dataset.prevTab !== undefined) {
-      el.setAttribute('tabindex', el.dataset.prevTab);
-      delete el.dataset.prevTab;
-     } else {
-      el.removeAttribute('tabindex');
-     }
-    }
-   });
-  }
- }
+ function setMenu(open) {
+  layers.forEach(layer => layer.classList.toggle("active", open));
+  ul?.classList.toggle("show", open);
+  menuBtn.setAttribute("aria-expanded", String(open));
+  nav?.setAttribute("aria-hidden", String(!open));
 
- if (!menuBtn.hasAttribute("role")) menuBtn.setAttribute("role", "button");
- if (!menuBtn.hasAttribute("tabindex")) menuBtn.setAttribute("tabindex", "0");
- if (!menuBtn.hasAttribute("aria-expanded")) menuBtn.setAttribute("aria-expanded", "false");
- if (nav && !nav.hasAttribute("aria-hidden")) nav.setAttribute("aria-hidden", "true");
- setNavInert(true);
-
- function toggleMenu() {
-  layers.forEach(layer => layer.classList.toggle('active'));
-  if (ul) ul.classList.toggle('show');
- 
-  const isOpen = ul ? ul.classList.contains('show') : menuBtn.getAttribute('aria-expanded') === 'true';
-  menuBtn.setAttribute('aria-expanded', String(!!isOpen));
- 
   if (nav) {
-   nav.setAttribute('aria-hidden', String(!isOpen));
-   setNavInert(!isOpen);
-   if (isOpen) {
-    const firstFocusable = nav.querySelector('a, button');
-    if (firstFocusable) firstFocusable.focus();
-   } else {
-    menuBtn.focus();
-   }
+   nav.inert = !open;
+  }
+
+  document.body.classList.toggle("menu-open", open);
+
+  if (open) {
+   const firstLink = nav?.querySelector(".nav-bar-a");
+   firstLink?.focus();
   }
  }
 
  function onScroll() {
   const scrolled = window.scrollY > 1;
-  if (header) header.classList.toggle("scrolled", scrolled);
-  if (menuDesktop) menuDesktop.classList.toggle("scrolled", scrolled);
+  header?.classList.toggle("scrolled", scrolled);
+  menuDesktop?.classList.toggle("scrolled", scrolled);
  }
+
+ nav?.setAttribute("aria-hidden", "true");
+ nav.inert = true;
+
+ menuBtn.addEventListener("click", (event) => {
+  if (event.target.closest(".nav-bar-a")) return;
+
+  const open = menuBtn.getAttribute("aria-expanded") !== "true";
+  setMenu(open);
+ });
+
+ menuBtn.addEventListener("keydown", (event) => {
+  if (event.key !== "Enter" && event.key !== " " && event.key !== "Spacebar") return;
+  event.preventDefault();
+  const open = menuBtn.getAttribute("aria-expanded") !== "true";
+  setMenu(open);
+ });
+
+ nav?.querySelectorAll(".nav-bar-a").forEach(link => {
+  link.addEventListener("click", () => setMenu(false));
+ });
+
+ document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && menuBtn.getAttribute("aria-expanded") === "true") {
+   setMenu(false);
+   menuBtn.focus();
+  }
+ });
 
  window.addEventListener("scroll", onScroll, { passive: true });
  onScroll();
-
- menuBtn.addEventListener("click", toggleMenu);
- menuBtn.addEventListener("keydown", (e) => {
-  if (e.key === "Enter" || e.key === " " || e.key === "Spacebar") {
-   e.preventDefault();
-   toggleMenu();
-  }
- });
 });
