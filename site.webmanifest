@@ -13,13 +13,19 @@
  "categories": ["business", "portfolio", "developer"],
  "icons": [
   {
-   "src": "/assets/icon/icon_192px.webp",
+   "src": "./assets/icon/icon_180px.webp",
+   "sizes": "180x180",
+   "type": "image/webp",
+   "purpose": "any"
+  },
+  {
+   "src": "./assets/icon/icon_192px.webp",
    "sizes": "192x192",
    "type": "image/webp",
    "purpose": "any"
   },
   {
-   "src": "/assets/icon/icon_512px.webp",
+   "src": "./assets/icon/icon_512px.webp",
    "sizes": "512x512",
    "type": "image/webp",
    "purpose": "any"
@@ -27,49 +33,49 @@
  ],
  "screenshots": [
   {
-   "src": "/assets/web/web_1.webp",
+   "src": "./assets/web/web_1.webp",
    "sizes": "1920x1080",
    "label": "Inicio del portfolio",
    "type": "image/webp",
    "form_factor": "wide"
   },
   {
-   "src": "/assets/web/web_2.webp",
+   "src": "./assets/web/web_2.webp",
    "sizes": "1920x1080",
    "label": "Sección de proyectos",
    "type": "image/webp",
    "form_factor": "wide"
   },
   {
-   "src": "/assets/web/web_3.webp",
+   "src": "./assets/web/web_3.webp",
    "sizes": "1920x1080",
    "label": "Sección de proyectos",
    "type": "image/webp",
    "form_factor": "wide"
   },
   {
-   "src": "/assets/web/web_4.webp",
+   "src": "./assets/web/web_4.webp",
    "sizes": "1920x1080",
    "label": "Sección de proyectos y habilidades",
    "type": "image/webp",
    "form_factor": "wide"
   },
   {
-   "src": "/assets/web/web_5.webp",
+   "src": "./assets/web/web_5.webp",
    "sizes": "1920x1080",
    "label": "Sección de habilidades y acerca de mí",
    "type": "image/webp",
    "form_factor": "wide"
   },
   {
-   "src": "/assets/web/web_6.webp",
+   "src": "./assets/web/web_6.webp",
    "sizes": "1920x1080",
    "label": "Sección de acerca de mí y contacto",
    "type": "image/webp",
    "form_factor": "wide"
   },
   {
-   "src": "/assets/web/web_7.webp",
+   "src": "./assets/web/web_7.webp",
    "sizes": "1920x1080",
    "label": "Sección de contacto",
    "type": "image/webp",

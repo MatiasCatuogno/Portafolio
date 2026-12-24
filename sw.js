@@ -1,15 +1,15 @@
-const CACHE_NAME = "matias-catuogno-v1";
+const CACHE_NAME = "matias-catuogno-v3";
 
 const APP_SHELL = [
- "/index.html",
- "/styles.css",
- "/newdate.js",
- "/menubtn.js",
- "/form.js",
- "/site.webmanifest",
- "/assets/icon/icon_192px.webp",
- "/assets/icon/icon_512px.webp",
- "/assets/icon/icon_180px.webp"
+ "./index.html",
+ "./styles.css",
+ "./newdate.js",
+ "./menubtn.js",
+ "./form.js",
+ "./site.webmanifest",
+ "./assets/icon/icon_192px.webp",
+ "./assets/icon/icon_512px.webp",
+ "./assets/icon/icon_180px.webp"
 ];
 
 self.addEventListener("install", (event) => {
@@ -40,10 +40,10 @@ self.addEventListener("fetch", (event) => {
    fetch(event.request)
     .then((response) => {
      const copy = response.clone();
-     caches.open(CACHE_NAME).then((cache) => cache.put("/index.html", copy));
+     caches.open(CACHE_NAME).then((cache) => cache.put("./index.html", copy));
      return response;
     })
-    .catch(() => caches.match("/index.html"))
+    .catch(() => caches.match("./index.html"))
   );
   return;
  }

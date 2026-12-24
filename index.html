@@ -10,21 +10,27 @@
  <title>Matías Catuogno | Software Developer Full-Stack MERN en Buenos Aires</title>
  <meta name="description" content="Portfolio de Matías Catuogno, Software Developer Full-Stack especializado en el stack MERN y entornos JavaScript/TypeScript. Desarrollo aplicaciones web desde Buenos Aires, Argentina." />
  <meta name="keywords" content="Matías Catuogno, Software Developer, Desarrollador Full-Stack, MERN, JavaScript, TypeScript, Desarrollador web, Buenos Aires, Argentina, Portfolio" />
- <meta name="author" content="Matías Catuogno" />
  <meta name="robots" content="index, follow" />
+ <meta name="author" content="Matías Catuogno" />
+ <meta name="creator" content="Matías Catuogno" />
+ <meta name="publisher" content="Matías Catuogno" />
 <!-- Indexación y canonical -->
  <link rel="manifest" href="site.webmanifest" />
- <link rel="canonical" href="https://www.matiascatuogno.com.ar" />
- <link rel="alternate" hreflang="es-AR" href="https://www.matiascatuogno.com.ar" />
- <link rel="alternate" hreflang="x-default" href="https://www.matiascatuogno.com.ar" />
+ <link rel="canonical" href="https://matiascatuogno.github.io/Portafolio/" />
+ <link rel="alternate" hreflang="es-AR" href="https://matiascatuogno.github.io/Portafolio/" />
+ <link rel="alternate" hreflang="x-default" href="https://matiascatuogno.github.io/Portafolio/" />
  <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
 <!-- FavIcon y Apple Touch Icon -->
  <link rel="icon" href="./assets/favicon/favicon.ico" type="image/x-icon" />
  <link rel="shortcut icon" href="./assets/favicon/favicon.ico" type="image/x-icon" />
  <link rel="apple-touch-icon" href="./assets/icon/icon_180px.webp" />
 <!-- Conexiónes Tempranas -->
- <link rel="preconnect" href="https://fonts.googleapis.com" />
- <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+ <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin="" />
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+ <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="" />
+ <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="" />
+<!-- Preload de imagen crítica -->
+ <link rel="preload" as="image" href="./assets/icon/foto.webp" />
 <!-- Preloads de fuentes para mejorar el rendimiento -->
  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'" crossorigin="anonymous" />
  <noscript><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"></noscript>
@@ -33,7 +39,7 @@
  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css"></noscript>
  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
 <!-- CSS Crítico Inline -->
- <style>*{margin:0px;padding:0px;box-sizing:border-box;}html{scroll-behavior:smooth;}body{font-family:'Outfit',sans-serif;background:var(--dark);color:var(--text);overflow-x:hidden;line-height:1.6;}.btn,.form-group input,.form-group textarea,.btn-submit{font-family:'Outfit',sans-serif;}.review-quote{font-family:Georgia, serif;}</style>
+ <style>:root{--or:#4672FE;--text:#e8ecf5;--dark:#06080d;}*{margin:0px;padding:0px;box-sizing:border-box;}html{scroll-behavior:smooth;}body{font-family:'Outfit',sans-serif;background:var(--dark);color:var(--text);overflow-x:hidden;line-height:1.6;}.btn,.form-group input,.form-group textarea,.btn-submit{font-family:'Outfit',sans-serif;}.review-quote{font-family:Georgia, serif;}</style>
 <!-- Custom Css -->
  <link rel="stylesheet" href="styles.css?v=5" type="text/css" as="style" />
 <!-- Mobile Metas -->
@@ -49,8 +55,8 @@
  <meta property="og:image:width" content="1200" />
  <meta property="og:image:height" content="630" />
  <meta property="og:site_name" content="Matías Catuogno" />
- <meta property="og:url" content="https://www.matiascatuogno.com.ar" />
- <meta property="og:image" content="https://www.matiascatuogno.com.ar/assets/icon/foto.webp" />
+ <meta property="og:url" content="https://matiascatuogno.github.io/Portafolio/" />
+ <meta property="og:image" content="https://matiascatuogno.github.io/Portafolio/assets/icon/foto.webp" />
  <meta property="og:image:alt" content="Portfolio de Matías Catuogno, Software Developer" />
  <meta property="og:description" content="Portfolio de Matías Catuogno, Software Developer" />
 <!-- Twitter Cards -->
@@ -58,7 +64,7 @@
  <meta name="twitter:card" content="summary_large_image" />
  <meta name="twitter:title" content="Matías Catuogno | Software Developer" />
  <meta name="twitter:description" content="Portfolio de Matías Catuogno, Software Developer" />
- <meta name="twitter:image" content="https://www.matiascatuogno.com.ar/assets/icon/foto.webp" />
+ <meta name="twitter:image" content="https://matiascatuogno.github.io/Portafolio/assets/icon/foto.webp" />
 </head>
 <body>
  <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -70,7 +76,7 @@
    </a>
    <ul class="nlinks">
     <li><a href="#about">¿Quién Soy?</a></li>
-    <li><a href="#skills">Habilidades</a></li>
+    <li><a href="#skills">Tecnologías</a></li>
     <li><a href="#projects">Proyectos</a></li>
     <li><a href="#contact">Contacto</a></li>
    </ul>
@@ -97,7 +103,7 @@
      </li>
      <li class="nav-bar-li">
       <a href="#skills" class="nav-bar-a">
-       <i class="fas fa-laptop-code" aria-hidden="true"></i>Habilidades
+       <i class="fas fa-laptop-code" aria-hidden="true"></i>Tecnologías
       </a>
      </li>
      <li class="nav-bar-li">
@@ -163,8 +169,9 @@
   <section class="about" id="about">
    <article class="section-inner">
     <div class="section-inner-div">
-     <p class="section-label">Sobre mí</p>
-     <h2 class="section-title">¿Quién soy?</h2>
+     <h2 class="section-title">
+      <span class="section-title-span">< </span>Sobre mí <span class="section-title-span">/></span>
+     </h2>
      <div class="about-text">
       <p>Soy Matías Catuogno, Software Developer Full-Stack, formado en Coderhouse y especializado en el stack MERN. Desarrollo aplicaciones web para clientes y proyectos propios, integrando interfaces dinámicas, APIs REST y bases de datos.</p>
       <p>Participo desde el análisis y el diseño hasta la programación y la publicación. Busco colaborar en equipos profesionales donde pueda aportar soluciones claras, seguir creciendo y asumir nuevos desafíos tecnológicos.</p>
@@ -223,68 +230,148 @@
 <!-- SKILLS -->
   <section class="skills" id="skills">
    <article class="section-inner">
-    <p class="section-label">Tecnologías y herramientas</p>
-    <h2 class="section-title">Habilidades</h2>
+    <h2 class="section-title">
+     <span class="section-title-span">< </span>Tecnologías <span class="section-title-span"> /></span>
+    </h2>
     <p class="section-sub">Tecnologías de desarrollo web, herramientas de despliegue y software de diseño que utilizo en mis proyectos.</p>
-    <section class="skills-grid">
+    <section class="skills-grid" aria-label="Tecnologías clasificadas por categoría">
      <article class="skill-card">
-      <h3 class="skill-card-title">
-       <i class="fa-solid fa-code" aria-hidden="true"></i>
-       <span>FRONT-END</span>
-      </h3>
-      <div class="tech-tags">
-       <span class="tag">JavaScript</span>
-       <span class="tag">TypeScript</span>
-       <span class="tag">React.js</span>
-       <span class="tag">Tailwind CSS</span>
-       <span class="tag">Bootstrap</span>
-       <span class="tag">Sass</span>
-       <span class="tag">CSS3</span>
-       <span class="tag">HTML5</span>
+      <h3 class="skill-card-title">FRONT-END</h3>
+      <div class="technology-grid">
+       <div class="technology-item">
+        <i class="devicon-javascript-plain colored" aria-hidden="true"></i>
+        <span>JavaScript</span>
+       </div>
+       <div class="technology-item">
+        <i class="devicon-typescript-plain colored" aria-hidden="true"></i>
+        <span>TypeScript</span>
+       </div>
+       <div class="technology-item">
+        <i class="devicon-react-original colored" aria-hidden="true"></i>
+        <span>React.js</span>
+       </div>
+       <div class="technology-item">
+        <i class="devicon-tailwindcss-original colored" aria-hidden="true"></i>
+        <span>Tailwind CSS</span>
+       </div>
+       <div class="technology-item">
+        <i class="devicon-bootstrap-plain colored" aria-hidden="true"></i>
+        <span>Bootstrap</span>
+       </div>
+       <div class="technology-item">
+        <i class="devicon-sass-original colored" aria-hidden="true"></i>
+        <span>Sass</span>
+       </div>
+       <div class="technology-item">
+        <i class="devicon-css3-plain colored" aria-hidden="true"></i>
+        <span>CSS3</span>
+       </div>
+       <div class="technology-item">
+        <i class="devicon-html5-plain colored" aria-hidden="true"></i>
+        <span>HTML5</span>
+       </div>
       </div>
      </article>
      <article class="skill-card">
-      <h3 class="skill-card-title">
-       <i class="fa-solid fa-server" aria-hidden="true"></i>
-       <span>BACK-END</span>
-      </h3>
-      <div class="tech-tags">
-       <span class="tag">Nest.js</span>
-       <span class="tag">Node.js</span>
-       <span class="tag">Express.js</span>
-       <span class="tag">MongoDB</span>
-       <span class="tag">JWT</span>
-       <span class="tag">Socket.IO</span>
-       <span class="tag">Swagger</span>
-       <span class="tag">Artillery</span>
-       <span class="tag">Twilio</span>
-       <span class="tag">PHP</span>
-       <span class="tag">MySQL</span>
-       <span class="tag">Docker</span>
-       <span class="tag">Kubernetes</span>
-       <span class="tag">Firebase</span>
-       <span class="tag">Sequelize</span>
+      <h3 class="skill-card-title">BACK-END</h3>
+      <div class="technology-grid">
+       <div class="technology-item">
+        <i class="devicon-nestjs-original colored" aria-hidden="true"></i>
+        <span>Nest.js</span>
+       </div>
+       <div class="technology-item">
+        <i class="devicon-nodejs-plain colored" aria-hidden="true"></i>
+        <span>Node.js</span>
+       </div>
+       <div class="technology-item">
+        <i class="devicon-express-original" aria-hidden="true"></i>
+        <span>Express.js</span>
+       </div>
+       <div class="technology-item">
+        <i class="devicon-mongodb-plain colored" aria-hidden="true"></i>
+        <span>MongoDB</span>
+       </div>
+       <div class="technology-item">
+        <i class="devicon-php-plain colored" aria-hidden="true"></i>
+        <span>PHP</span>
+       </div>
+       <div class="technology-item">
+        <i class="devicon-mysql-original colored" aria-hidden="true"></i>
+        <span>MySQL</span>
+       </div>
+       <div class="technology-item">
+        <i class="fa-solid fa-gauge-high technology-fallback" aria-hidden="true"></i>
+        <span>Artillery</span>
+       </div>
+       <div class="technology-item">
+        <i class="devicon-swagger-plain colored" aria-hidden="true"></i>
+        <span>Swagger</span>
+       </div>
+       <div class="technology-item">
+        <i class="devicon-firebase-plain colored" aria-hidden="true"></i>
+        <span>Firebase</span>
+       </div>
+       <div class="technology-item">
+        <i class="devicon-docker-plain colored" aria-hidden="true"></i>
+        <span>Docker</span>
+       </div>
+       <div class="technology-item">
+        <i class="devicon-kubernetes-plain colored" aria-hidden="true"></i>
+        <span>Kubernetes</span>
+       </div>
+       <div class="technology-item">
+        <i class="devicon-sequelize-plain colored" aria-hidden="true"></i>
+        <span>Sequelize</span>
+       </div>
       </div>
      </article>
      <article class="skill-card skill-card-wide">
-      <h3 class="skill-card-title">
-       <i class="fa-solid fa-toolbox" aria-hidden="true"></i>
-       <span>HERRAMIENTAS Y DISEÑO</span>
-      </h3>
-      <div class="tech-tags">
-       <span class="tag">npm</span>
-       <span class="tag">Vercel</span>
-       <span class="tag">Render</span>
-       <span class="tag">Netlify</span>
-       <span class="tag">Git</span>
-       <span class="tag">GitHub</span>
-       <span class="tag">GitHub Pages</span>
-       <span class="tag">Cloudflare</span>
-       <span class="tag">Postman</span>
-       <span class="tag">Figma</span>
-       <span class="tag">Adobe Photoshop</span>
-       <span class="tag">Adobe Illustrator</span>
-       <span class="tag">Adobe Premiere Pro</span>
+      <h3 class="skill-card-title">HERRAMIENTAS Y DISEÑO</h3>
+      <div class="technology-grid">
+       <div class="technology-item">
+        <i class="devicon-vercel-original" aria-hidden="true"></i>
+        <span>Vercel</span>
+       </div>
+       <div class="technology-item">
+        <i class="fa-solid fa-cloud technology-fallback" aria-hidden="true"></i>
+        <span>Render</span>
+       </div>
+       <div class="technology-item">
+        <i class="devicon-netlify-plain colored" aria-hidden="true"></i>
+        <span>Netlify</span>
+       </div>
+       <div class="technology-item">
+        <i class="devicon-git-plain colored" aria-hidden="true"></i>
+        <span>Git</span>
+       </div>
+       <div class="technology-item">
+        <i class="devicon-github-original" aria-hidden="true"></i>
+        <span>GitHub</span>
+       </div>
+       <div class="technology-item">
+        <i class="devicon-githubactions-plain colored" aria-hidden="true"></i>
+        <span>GitHub Actions</span>
+       </div>
+       <div class="technology-item">
+        <i class="devicon-cloudflare-plain colored" aria-hidden="true"></i>
+        <span>Cloudflare</span>
+       </div>
+       <div class="technology-item">
+        <i class="devicon-figma-plain colored" aria-hidden="true"></i>
+        <span>Figma</span>
+       </div>
+       <div class="technology-item">
+        <i class="devicon-photoshop-plain colored" aria-hidden="true"></i>
+        <span>Photoshop</span>
+       </div>
+       <div class="technology-item">
+        <i class="devicon-illustrator-plain colored" aria-hidden="true"></i>
+        <span>Illustrator</span>
+       </div>
+       <div class="technology-item">
+        <i class="devicon-premierepro-plain colored" aria-hidden="true"></i>
+        <span>Premiere Pro</span>
+       </div>
       </div>
      </article>
     </section>
@@ -294,8 +381,10 @@
 <!-- PROJECTS -->
   <section class="projects" id="projects">
    <article class="section-inner">
-    <p class="section-label">Trabajo seleccionado</p>
-    <h2 class="section-title">Clientes</h2>
+    <h2 class="section-title">
+     <span class="section-title-span">< </span>Proyectos <span class="section-title-span"> /></span>
+    </h2>
+    <h3 class="section-subtitle">Clientes</h3>
     <p class="section-sub">Una selección de trabajos hechos para clientes.</p>
     <section class="projects-grid">
      <article class="project-card">
@@ -393,8 +482,7 @@
      </article>
     </section>
     <br>
-    <h2 class="section-title">Proyectos</h2>
-    <h3 class="section-subtitle">Frontend</h3>
+    <h3 class="section-subtitle">Personales</h3>
     <p class="section-sub">Interfaces web desarrolladas con JavaScript y React para practicar experiencias dinámicas, accesibles y adaptables.</p>
     <section class="projects-grid">
      <article class="project-card">
@@ -484,7 +572,7 @@
     </section>
     <br>
     <h3 class="section-subtitle">Backend</h3>
-    <p class="section-sub">APIs y servicios desarrollados con Node.js para gestionar datos, autenticación y operaciones entre servidor e interfaz.</p>
+    <p class="section-sub">APIs y servicios desarrollados con Node.js, Express.js y MongoDB para gestionar datos, autenticación y operaciones.</p>
     <section class="projects-grid">
      <article class="project-card">
       <a class="project-main-link" href="https://commerceflow-igk6.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="Abrir API Ecommerce">
@@ -555,8 +643,10 @@
 <!-- CONTACT -->
   <section class="contact" id="contact">
    <article class="section-inner">
-    <p class="section-label">Contacto</p>
-    <h2 class="section-title">¿En qué puedo ayudarte?</h2>
+    <h2 class="section-title">
+     <span class="section-title-span">< </span>Contacto <span class="section-title-span">/></span>
+    </h2>
+    <p class="section-label">¿En qué puedo ayudarte?</p>
     <section class="contact-grid">
      <form class="contact-form" id="form" novalidate aria-describedby="form-valid-msg">
       <p class="form-title">Enviar mensaje</p>
@@ -605,7 +695,7 @@
      <ul>
       <li><a href="#about">¿Quién soy?</a></li>
       <li><a href="./assets/cv/Matias-Catuogno-CV.pdf" download>Descargar CV</a></li>
-      <li><a href="#skills">Habilidades</a></li>
+      <li><a href="#skills">Tecnologías</a></li>
       <li><a href="#projects">Proyectos</a></li>
       <li><a href="#contact">Contacto</a></li>
      </ul>
@@ -626,7 +716,7 @@
      <a href="https://www.instagram.com/maty_catuogno/" title="Instagram" class="social-link" aria-label="Instagram">
       <i class="fa-brands fa-instagram" aria-hidden="true"></i>
      </a>
-     <a rel="noopener noreferrer" href="https://github.com/matiascatuogno" title="GitHub" target="_blank" class="social-link" aria-label="GitHub">
+     <a rel="noopener noreferrer" href="https://github.com/matiascatuogno/" title="GitHub" target="_blank" class="social-link" aria-label="GitHub">
       <i class="fa-brands fa-github" aria-hidden="true"></i>
      </a>
      <a rel="noopener" href="https://www.linkedin.com/in/matiascatuogno/" title="LinkedIn" target="_blank" class="social-link" aria-label="LinkedIn">
@@ -644,7 +734,7 @@
      <a href="https://www.instagram.com/maty_catuogno/" title="Instagram" target="_blank" class="social-link" aria-label="Instagram">
       <i class="fa-brands fa-instagram" aria-hidden="true"></i>
      </a>
-     <a rel="noopener noreferrer" href="https://github.com/matiascatuogno" title="GitHub" target="_blank" class="social-link" aria-label="GitHub">
+     <a rel="noopener noreferrer" href="https://github.com/matiascatuogno/" title="GitHub" target="_blank" class="social-link" aria-label="GitHub">
       <i class="fa-brands fa-github" aria-hidden="true"></i>
      </a>
      <a rel="noopener" href="https://www.linkedin.com/in/matiascatuogno/" title="LinkedIn" target="_blank" class="social-link" aria-label="LinkedIn">
@@ -658,15 +748,37 @@
   </section>
  </footer>
 <!-- SCRIPTS -->
- <script src="./newdate.js?v=3" type="text/javascript" defer></script>
- <script src="./menubtn.js?v=3" type="text/javascript" defer></script>
- <script src="./form.js" type="text/javascript" defer></script>
+ <script src="./newdate.js?v=4" type="text/javascript" defer></script>
+ <script src="./menubtn.js?v=4" type="text/javascript" defer></script>
+ <script src="./form.js?v=2" type="text/javascript" defer></script>
  <script>
-  if ('serviceWorker' in navigator) {
-   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('/sw.js').catch((error) => {
-     console.error('No se pudo registrar el Service Worker:', error);
-    });
+  if ("serviceWorker" in navigator) {
+   window.addEventListener("load", () => {
+    const cleanupKey = "matias-catuogno-sw-cleanup-v1";
+
+    const registerServiceWorker = () => {
+     navigator.serviceWorker.register("./sw.js", { scope: "./" }).catch((error) => {
+      console.error("No se pudo registrar el Service Worker:", error);
+     });
+    };
+
+    if (!localStorage.getItem(cleanupKey)) {
+     Promise.all([
+      navigator.serviceWorker.getRegistrations().then((registrations) =>
+       Promise.all(registrations.map((registration) => registration.unregister()))
+      ),
+      caches.keys().then((keys) =>
+       Promise.all(keys
+        .filter((key) => key.startsWith("matias-catuogno-"))
+        .map((key) => caches.delete(key)))
+      )
+     ]).finally(() => {
+      localStorage.setItem(cleanupKey, "true");
+      registerServiceWorker();
+     });
+    } else {
+     registerServiceWorker();
+    }
    });
   }
  </script>
@@ -674,10 +786,10 @@
   {
    "@context": "https://schema.org",
    "@type": "Person",
-   "@id": "https://www.matiascatuogno.com.ar",
+   "@id": "https://matiascatuogno.github.io/Portafolio/",
    "name": "Matías Catuogno",
-   "url": "https://www.matiascatuogno.com.ar",
-   "logo": "https://www.matiascatuogno.com.ar/assets/icon/foto.webp",
+   "url": "https://matiascatuogno.github.io/Portafolio/",
+   "logo": "https://matiascatuogno.github.io/Portafolio/assets/icon/foto.webp",
    "jobTitle": "Software Developer",
    "description": "Software Developer, Zona Norte de Buenos Aires. Software developer enfocado en soluciones digitales. Especialista en Stack MERN y Todo entorno Javascript/Typescript.",
    "address": {
@@ -687,7 +799,7 @@
     "addressCountry": "AR"
    },
    "sameAs": [
-    "https://github.com/matiascatuogno",
+    "https://www.github.com/matiascatuogno",
     "https://www.instagram.com/maty_catuogno/",
     "https://www.linkedin.com/in/matiascatuogno/"
    ]
